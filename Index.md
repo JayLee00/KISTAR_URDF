@@ -14,8 +14,8 @@ KISTAR Hand(4지)와 KISTAR-SON(5지)의 URDF·MuJoCo MJCF 공개 배포 리포(
 ```
 KISTAR_URDF/
 ├── README.md, LICENSE, CITATION.cff, Index.md
-├── doc/                    # 미리보기·관성표 (14 files)
-├── tools/                  # 파이썬 스크립트 (9 files)
+├── doc/                    # 미리보기·관성표 (11 files)
+├── tools/                  # 파이썬 스크립트 (8 files)
 └── robots/hands/
     ├── kistar_hand/        # URDF/XML 12개, SYSID.md, INERTIA.md, sysid/ (JSON 4), 01_kistar_hand_stl/ (STL)
     └── kistar_son/         # URDF 2, XML 2, 01_kistar_son_STL/ (STL)
