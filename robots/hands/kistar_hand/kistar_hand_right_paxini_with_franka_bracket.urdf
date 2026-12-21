@@ -1,0 +1,1224 @@
+<?xml version="1.0" ?>
+<!--Made by Jaesung Lee from PRIME Lab/ Last update: 2025-08-15-->
+<!--Modified by Jaesung Lee from PRIME Lab/ Last update: 2026-06-01-->
+
+<robot name="kistar_hand_right_paxini">
+
+
+
+  <!-- PALM -->
+    <link name="franka_bracket_round_link">
+      <collision>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/franka_bracket_round_link.STL"/>
+        </geometry>
+      </collision>
+      <inertial>
+        <mass value="0."/>
+        <origin rpy="0 0 0" xyz="-0. 0. 0."/>
+        <inertia ixx="0." ixy="0." ixz="0."
+        iyy="0." iyz="-0." izz="0."/>
+      </inertial>
+      <visual>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/franka_bracket_round_link.STL"/>
+        </geometry>
+        <material name="Black">
+          <color rgba="0.094118 0.094118 0.098039 1"/>
+        </material>
+      </visual>
+    </link>
+
+    <link name="right_hand_base_bracket_15deg_link">
+      <collision>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_base_bracket_15deg_link.STL"/>
+        </geometry>
+      </collision>
+      <inertial>
+        <mass value="0."/>
+        <origin rpy="0 0 0" xyz="0. 0. 0."/>
+        <inertia ixx="0." ixy="0." ixz="0."
+        iyy="0." iyz="-0." izz="0."/>
+      </inertial>
+      <visual>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_base_bracket_15deg_link.STL"/>
+        </geometry>
+        <material name="Black">
+          <color rgba="0.094118 0.094118 0.098039 1"/>
+        </material>
+      </visual>
+    </link>
+
+    <joint name="right_hand_base_bracket_15deg_joint" type="fixed">
+      <origin rpy="0. 0. 0." xyz="0. 0. 0.013"/>
+      <parent link="franka_bracket_round_link"/>
+      <child link="right_hand_base_bracket_15deg_link"/>
+    </joint>
+
+    <link name="right_hand_base_link">
+      <collision>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_base_link.STL"/>
+        </geometry>
+      </collision>
+      <inertial>
+        <mass value="0.15476"/>
+        <origin rpy="0 0 0" xyz="-0.01669 0.00079 -0.02862"/>
+        <inertia ixx="0.00032705182" ixy="-0.00001050022" ixz="0.00005386046"
+        iyy="0.00035100257" iyz="-0.00000337009" izz="0.00016323150"/>
+      </inertial>
+      <visual>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_base_link.STL"/>
+        </geometry>
+        <material name="Black">
+          <color rgba="0.094118 0.094118 0.098039 1"/>
+        </material>
+      </visual>
+    </link>
+
+    <joint name="right_hand_base_bracket_15deg_joint" type="fixed">
+      <origin rpy="3.141592 -1.8326 0." xyz="-0.06983 0.008 0.04366"/>
+      <parent link="right_hand_base_bracket_15deg_link"/>
+      <child link="right_hand_base_link"/>
+    </joint>
+
+  <!-- THUMB -->
+    <link name="right_hand_thumb_base_link">
+      <collision>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_thumb_base_link.STL"/>
+        </geometry>
+      </collision>
+      <inertial>
+        <mass value="0.01904"/>
+        <origin rpy="0 0 0" xyz="0.01002 0.00044 0"/>
+        <inertia ixx="1.06828e-06" ixy="2.43355e-09" ixz="0" iyy="1.53806e-06" iyz="0" izz="1.23774e-06"/>
+      </inertial>
+      <visual>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_thumb_base_link.STL"/>
+        </geometry>
+        <material name="Black">
+          <color rgba="0.094118 0.094118 0.098039 1"/>
+        </material>
+      </visual>
+    </link>
+
+    <!-- THUMB JOINT -->
+    <joint name="right_hand_thumb_base_joint" type="fixed">
+      <origin rpy="-0.0873 0. 0." xyz="-0.0107 0.01224 0.03612"/>
+      <parent link="right_hand_base_link"/>
+      <child link="right_hand_thumb_base_link"/>
+    </joint>
+
+
+    <link name="right_hand_thumb_0_link">
+      <collision>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_thumb_0_link.STL"/>
+        </geometry>
+      </collision>
+      <inertial>
+        <mass value="0.02423"/>
+        <origin rpy="0 0 0" xyz="-0.00752901 0.0214321 5.00978e-10"/>
+        <inertia ixx="2.49257e-06" ixy="2.1167e-07" ixz="-8.53405e-14" iyy="1.87944e-06" iyz="3.42209e-13" izz="3.08151e-06"/>
+      </inertial>
+      <visual>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_thumb_0_link.STL"/>
+        </geometry>
+        <material name="MetallicRed">
+          <color rgba="0.784314 0.062745 0.180392 1"/>
+        </material>
+      </visual>
+    </link>
+
+    <!-- servo identified on the real hand (servo_right_paxini.json): kp=0.4785 N m/rad, kv=1.245 N m s/rad, armature=1.004e-05 kg m^2, delay=0.0482 s -->
+    <joint name="right_hand_thumb_0_joint" type="revolute">
+      <axis xyz="0 0 -1"/>
+      <limit effort="0.3231" lower="0." upper="1.5708" velocity="6.283"/>
+      <origin rpy="0. 0. 0." xyz="0.0197 0.002 0."/>
+      <parent link="right_hand_thumb_base_link"/>
+      <child link="right_hand_thumb_0_link"/>
+      <dynamics damping="0" friction="0.001308"/>
+    </joint>
+
+    <link name="right_hand_thumb_1_link">
+      <collision>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_thumb_1_link.STL"/>
+        </geometry>
+      </collision>
+      <inertial>
+      <mass value="0.00191"/>
+        <origin rpy="0 0 0" xyz="-0.00157942 0.00344079 -1.52699e-08"/>
+        <inertia ixx="2.1398e-07" ixy="-5.01647e-09" ixz="9.52771e-15" iyy="2.097e-07" iyz="2.62107e-13" izz="5.32929e-08"/>
+      </inertial>
+      <visual>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_thumb_1_link.STL"/>
+        </geometry>
+        <material name="MetallicRed">
+          <color rgba="0.784314 0.062745 0.180392 1"/>
+        </material>
+      </visual>
+    </link>
+
+    <!-- servo identified on the real hand (servo_right_paxini.json): kp=7.107 N m/rad, kv=0.1455 N m s/rad, armature=2.328e-05 kg m^2, delay=0.0482 s -->
+    <joint name="right_hand_thumb_1_joint" type="revolute">
+      <axis xyz="0 1 0"/>
+      <limit effort="0.1741" lower="-1.6042" upper="1.5708" velocity="6.283"/>
+      <origin rpy="0. 0. 0." xyz="0. 0.036 0."/>
+      <parent link="right_hand_thumb_0_link"/>
+      <child link="right_hand_thumb_1_link"/>
+      <dynamics damping="0" friction="0.001495"/>
+    </joint>
+
+
+    <link name="right_hand_thumb_2_link">
+      <collision>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_thumb_2_link.STL"/>
+        </geometry>
+      </collision>
+      <inertial>
+        <mass value="0.01827"/>
+        <origin rpy="0 0 0" xyz="-0.00166406 0.0167509 -1.26058e-07"/>
+        <inertia ixx="3.13791e-06" ixy="-2.383e-11" ixz="5.20091e-12" iyy="1.07556e-06" iyz="1.34245e-11" izz="2.59207e-06"/>
+      </inertial>
+      <visual>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_thumb_2_link.STL"/>
+        </geometry>
+        <material name="Black">
+          <color rgba="0.094118 0.094118 0.098039 1"/>
+        </material>
+      </visual>
+    </link>
+
+    <!-- servo identified on the real hand (servo_right_paxini.json): kp=19.06 N m/rad, kv=0.1777 N m s/rad, armature=2.298e-05 kg m^2, delay=0.0482 s -->
+    <joint name="right_hand_thumb_2_joint" type="revolute">
+      <axis xyz="0 0 -1"/>
+      <limit effort="0.2126" lower="0" upper="1.5708" velocity="6.283"/>
+      <origin rpy="0. 0. 0." xyz="0. 0.0102 0."/>
+      <parent link="right_hand_thumb_1_link"/>
+      <child link="right_hand_thumb_2_link"/>
+      <dynamics damping="0" friction="0.0001019"/>
+    </joint>
+
+
+    <link name="right_hand_thumb_3_link">
+      <collision>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_thumb_3_link.STL"/>
+        </geometry>
+      </collision>
+    <inertial>
+        <mass value="0.00719"/>
+        <origin rpy="0 0 0" xyz="-0.00137658 0.00621995 -7.55604e-08"/>
+      <inertia ixx="7.35604e-07" ixy="2.21297e-08" ixz="-2.31522e-12" iyy="7.12329e-07" iyz="-1.35022e-12" izz="2.00497e-07"/>    </inertial>
+      <visual>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_thumb_3_link.STL"/>
+        </geometry>
+        <material name="MetallicRed">
+          <color rgba="0.784314 0.062745 0.180392 1"/>
+        </material>
+      </visual>
+    </link>
+
+    <!-- servo identified on the real hand (servo_right_paxini.json): kp=5.52 N m/rad, kv=0.009881 N m s/rad, armature=2.544e-06 kg m^2, delay=0.0482 s -->
+    <joint name="right_hand_thumb_3_joint" type="revolute">
+      <axis xyz="0 0 -1"/>
+      <limit effort="0.142" lower="0" upper="1.5708" velocity="6.283"/>
+      <origin rpy="0. 0. 0." xyz="0. 0.0335 0."/>
+      <parent link="right_hand_thumb_2_link"/>
+      <child link="right_hand_thumb_3_link"/>
+      <dynamics damping="0" friction="0.0001921"/>
+    </joint>  
+
+
+    <link name="right_hand_thumb_3_tip_link">
+      <collision>
+        <origin rpy="1.5708 0 1.5708" xyz="-0.0146 0.0085 -0.015"/>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/paxini_tip_visuals.stl" scale="0.001 0.001 0.001"/>
+        </geometry>
+      </collision>
+    <inertial>
+        <mass value="0.00719"/>
+        <origin rpy="0 0 0" xyz="-0.0050817 0.0243088 -0.000412634"/>
+        <inertia ixx="8.31482e-07" ixy="2.9581e-08" ixz="-1.10519e-10" iyy="5.36212e-07" iyz="-1.77556e-10" izz="7.19384e-07"/>    </inertial>
+      <visual>
+        <origin rpy="1.5708 0 1.5708" xyz="-0.0146 0.0085 -0.015"/>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/paxini_tip_visuals.stl" scale="0.001 0.001 0.001"/>
+        </geometry>
+        <material name="Silicone">
+          <color rgba="0.980392 0.976471 0.964706 1"/>
+        </material>
+      </visual>
+    </link>
+
+    <joint name="right_hand_thumb_3_tip_joint" type="fixed">
+      <origin rpy="0. 0. 0." xyz="0. 0. 0."/>
+      <parent link="right_hand_thumb_3_link"/>
+      <child link="right_hand_thumb_3_tip_link"/>
+    </joint>
+
+
+    <link name="right_hand_thumb_pad_0">
+      <collision>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/pad.STL"/>
+        </geometry>
+      </collision>
+      <inertial>
+        <mass value="0.0"/>
+        <origin rpy="0 0 0" xyz="0 0 0"/>
+        <inertia ixx="0.0" ixy="0.0" ixz="0.0" iyy="0.0" iyz="0.0" izz="0.0"/>
+      </inertial>
+      <visual>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/pad.STL"/>
+        </geometry>
+        <material name="Silicone">
+          <color rgba="0.980392 0.976471 0.964706 1"/>
+        </material>
+      </visual>
+    </link>
+
+    <joint name="right_hand_thumb_pad_0_joint" type="fixed">
+      <origin rpy="1.5708 0. 0." xyz="0.00525 0.00865 0."/>
+      <parent link="right_hand_thumb_2_link"/>
+      <child link="right_hand_thumb_pad_0"/>
+    </joint>
+
+
+    <link name="right_hand_thumb_pad_1">
+      <collision>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/pad.STL"/>
+        </geometry>
+      </collision>
+      <inertial>
+        <mass value="0.0"/>
+        <origin rpy="0 0 0" xyz="0 0 0"/>
+        <inertia ixx="0.0" ixy="0.0" ixz="0.0" iyy="0.0" iyz="0.0" izz="0.0"/>
+      </inertial>
+      <visual>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/pad.STL"/>
+        </geometry>
+        <material name="Silicone">
+          <color rgba="0.980392 0.976471 0.964706 1"/>
+        </material>
+      </visual>
+    </link>
+
+    <joint name="right_hand_thumb_pad_1_joint" type="fixed">
+      <origin rpy="1.5708 0. 0." xyz="0.00525 0.02485 0."/>
+      <parent link="right_hand_thumb_2_link"/>
+      <child link="right_hand_thumb_pad_1"/>
+    </joint>
+
+
+  <!--INDEX-->
+      <link name="right_hand_index_base_link">
+      <collision>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_finger_base_link.STL"/>
+        </geometry>
+      </collision>
+      <inertial>
+        <mass value="0.01904"/>
+        <origin rpy="0 0 0" xyz="0.01338 0.00095 -0.00207"/>
+        <inertia ixx="1.11222e-06" ixy="-6.15726e-08" ixz="3.74767e-08" iyy="1.99382e-06" iyz="-5.80216e-09" izz="1.64591e-06"/>
+      </inertial>
+      <visual>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_finger_base_link.STL"/>
+        </geometry>
+        <material name="Black">
+          <color rgba="0.094118 0.094118 0.098039 1"/>
+        </material>
+      </visual>
+    </link>
+
+    <joint name="right_hand_index_base_joint" type="fixed">
+      <origin rpy="-0.0873 0. 0." xyz="-0.0107 0.02883 0.06375"/>
+      <parent link="right_hand_base_link"/>
+      <child link="right_hand_index_base_link"/>
+    </joint>
+
+
+    <link name="right_hand_index_0_link">
+      <collision>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_finger_0_link.STL"/>
+        </geometry>
+      </collision>
+      <inertial>
+        <mass value="0.00473"/>
+        <origin rpy="0 0 0" xyz="-0.00353 0 0.00948"/>
+        <inertia ixx="3.44423e-07" ixy="0" ixz="-5.97066e-08" iyy="4.41123e-07" iyz="0" izz="5.6123e-07"/>
+      </inertial>
+      <visual>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_finger_0_link.STL"/>
+        </geometry>
+        <material name="MetallicRed">
+          <color rgba="0.784314 0.062745 0.180392 1"/>
+        </material>
+      </visual>
+    </link>
+
+    <!-- servo identified on the real hand (servo_right_paxini.json): kp=6.057 N m/rad, kv=0.1248 N m s/rad, armature=2.627e-05 kg m^2, delay=0.03641 s -->
+    <joint name="right_hand_index_0_joint" type="revolute">
+      <axis xyz="1 0 0"/>
+      <limit effort="0.2057" lower="-0.4288" upper="0.3996" velocity="6.283"/>
+      <origin rpy="0. 0. 0." xyz="0.02325 0. 0.0047"/>
+      <parent link="right_hand_index_base_link"/>
+      <child link="right_hand_index_0_link"/>
+      <dynamics damping="0" friction="0.07006"/>
+    </joint>
+
+
+    <link name="right_hand_index_1_link">
+      <collision>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_finger_1_link.STL"/>
+        </geometry>
+      </collision>
+      <inertial>
+        <mass value="0.03549"/>
+        <origin rpy="0 0 0" xyz="-0.00166 0 0.01675"/>
+        <inertia ixx="6.11309e-06" ixy="0" ixz="2.33055e-09" iyy="5.0525e-06" iyz="0" izz="2.09228e-06"/>
+      </inertial>
+      <visual>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_finger_1_link.STL"/>
+        </geometry>
+        <material name="Black">
+          <color rgba="0.094118 0.094118 0.098039 1"/>
+        </material>
+      </visual>
+    </link>
+
+    <!-- servo identified on the real hand (servo_right_paxini.json): kp=20.3 N m/rad, kv=0.3949 N m s/rad, armature=5.8e-05 kg m^2, delay=0.03641 s -->
+    <joint name="right_hand_index_1_joint" type="revolute">
+      <axis xyz="0 1 0"/>
+      <limit effort="0.3578" lower="-0.0051" upper="1.5708" velocity="6.283"/>
+      <origin rpy="0. 0. 0." xyz="0.002 0. 0.0195"/>
+      <parent link="right_hand_index_0_link"/>
+      <child link="right_hand_index_1_link"/>
+      <dynamics damping="0" friction="0.03547"/>
+    </joint>
+
+
+    <link name="right_hand_index_2_link">
+      <collision>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_finger_2_link.STL"/>
+        </geometry>
+      </collision>
+      <inertial>
+        <mass value="0.00300"/>
+        <origin rpy="0 0 0" xyz="-0.001461 -7.341e-07 0.00659653"/>
+        <inertia ixx="3.28644e-07" ixy="-3.6147e-13" ixz="8.87075e-09" iyy="8.25715e-08" iyz="4.64622e-13" izz="3.21886e-07"/>
+      </inertial>
+      <visual>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_finger_2_link.STL"/>
+        </geometry>
+        <material name="MetallicRed">
+          <color rgba="0.784314 0.062745 0.180392 1"/>
+        </material>
+      </visual>
+    </link>
+
+    <!-- servo identified on the real hand (servo_right_paxini.json): kp=22.34 N m/rad, kv=0.2904 N m s/rad, armature=0.0002632 kg m^2, delay=0.03641 s -->
+    <joint name="right_hand_index_2_joint" type="revolute">
+      <axis xyz="0 1 0"/>
+      <limit effort="0.08779" lower="-0.0602" upper="1.5900" velocity="6.283"/>
+      <origin rpy="0 0 0" xyz="0. 0. 0.0335"/>
+      <parent link="right_hand_index_1_link"/>
+      <child link="right_hand_index_2_link"/>
+      <dynamics damping="0" friction="0.0501"/>
+    </joint>
+
+
+    <link name="right_hand_index_2_motor_link">
+      <collision>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_finger_2_motor_link.STL"/>
+        </geometry>
+      </collision>
+      <inertial>
+        <mass value="0.015"/>
+        <origin rpy="0 0 0" xyz="-0.00162989 1.77528e-08 -0.00677935"/>
+        <inertia ixx="1.09581e-06" ixy="-1.7035e-12" ixz="-2.77728e-09" iyy="7.59017e-07" iyz="-6.14868e-12" izz="7.71082e-07"/>
+      </inertial>
+      <visual>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_finger_2_motor_link.STL"/>
+        </geometry>
+        <material name="Black">
+          <color rgba="0.094118 0.094118 0.098039 1"/>
+        </material>
+      </visual>
+    </link> 
+
+    <joint name="right_hand_index_2_motor_joint" type="fixed">
+      <origin rpy="0. 0. 0." xyz="0. 0. 0.0267"/>
+      <parent link="right_hand_index_2_link"/>
+      <child link="right_hand_index_2_motor_link"/>
+    </joint>
+
+
+    <link name="right_hand_index_3_link">
+      <collision>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_finger_3_link.STL"/>
+        </geometry>
+      </collision>
+      <inertial>
+        <mass value="0.00719"/>
+        <origin rpy="0 0 0" xyz="-0.00137 0 0.00621"/>
+        <inertia ixx="7.3654e-07" ixy="0" ixz="2.227e-08" iyy="2.0117e-07" iyz="0" izz="7.1277e-07"/>
+      </inertial>
+      <visual>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_finger_3_link.STL"/>
+        </geometry>
+        <material name="MetallicRed">
+          <color rgba="0.784314 0.062745 0.180392 1"/>
+        </material>
+      </visual>
+    </link>
+
+    <!-- servo identified on the real hand (servo_right_paxini.json): kp=1.722 N m/rad, kv=0.0311 N m s/rad, armature=2.286e-05 kg m^2, delay=0.03641 s -->
+    <joint name="right_hand_index_3_joint" type="revolute">
+      <axis xyz="0 1 0"/>
+      <limit effort="0.09387" lower="-0.8234" upper="1.5708" velocity="6.283"/>
+      <origin rpy="0 0 0" xyz="0. 0. 0."/>
+      <parent link="right_hand_index_2_motor_link"/>
+      <child link="right_hand_index_3_link"/>
+      <dynamics damping="0" friction="2.779e-05"/>
+    </joint>
+
+
+    <link name="right_hand_index_3_tip_link">
+      <collision>
+        <origin rpy="1.5708 -1.5708 1.5708" xyz="-0.0126 0.0146 -0.0015"/>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/paxini_tip_visuals.stl" scale="0.001 0.001 0.001"/>
+        </geometry>
+      </collision>
+      <inertial>
+        <mass value="0.00719"/>
+        <origin rpy="0 0 0" xyz="-0.0030731 1.09213e-05 0.0142578"/>
+        <inertia ixx="8.32193e-07" ixy="1.28067e-10" ixz="3.02055e-08" iyy="7.20587e-07" iyz="7.48377e-11" izz="5.33728e-07"/>
+      </inertial>
+      <visual>
+        <origin rpy="1.5708 -1.5708 1.5708" xyz="-0.0126 0.0146 -0.0015"/>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/paxini_tip_visuals.stl" scale="0.001 0.001 0.001"/>
+        </geometry>
+        <material name="Silicone">
+          <color rgba="0.980392 0.976471 0.964706 1"/>
+        </material>
+      </visual>
+    </link>
+
+    <joint name="right_hand_index_3_tip_joint" type="fixed">
+      <origin rpy="0. 0. 0." xyz="-0.002 0. 0.010"/>
+      <parent link="right_hand_index_3_link"/>
+      <child link="right_hand_index_3_tip_link"/>
+    </joint>
+
+    <link name="right_hand_index_pad_0">
+      <collision>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/pad.STL"/>
+        </geometry>
+      </collision>
+      <inertial>
+        <mass value="0.0"/>
+        <origin rpy="0 0 0" xyz="0 0 0"/>
+        <inertia ixx="0.0" ixy="0.0" ixz="0.0" iyy="0.0" iyz="0.0" izz="0.0"/>
+      </inertial>
+      <visual>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/pad.STL"/>
+        </geometry>
+        <material name="Silicone">
+          <color rgba="0.980392 0.976471 0.964706 1"/>
+        </material>
+      </visual>
+    </link>
+
+    <joint name="right_hand_index_pad_0_joint" type="fixed">
+      <origin rpy="0. 0. 0." xyz="0.00525 0. 0.00865"/>
+      <parent link="right_hand_index_1_link"/>
+      <child link="right_hand_index_pad_0"/>
+    </joint>
+
+  
+    <link name="right_hand_index_pad_1">
+      <collision>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/pad.STL"/>
+        </geometry>
+      </collision>
+      <inertial>
+        <mass value="0.0"/>
+        <origin rpy="0 0 0" xyz="0 0 0"/>
+        <inertia ixx="0.0" ixy="0.0" ixz="0.0" iyy="0.0" iyz="0.0" izz="0.0"/>
+      </inertial>
+      <visual>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/pad.STL"/>
+        </geometry>
+        <material name="Silicone">
+          <color rgba="0.980392 0.976471 0.964706 1"/>
+        </material>
+      </visual>
+    </link>
+
+    <joint name="right_hand_index_pad_1_joint" type="fixed">
+      <origin rpy="0. 0. 0." xyz="0.00525 0. 0.02485"/>
+      <parent link="right_hand_index_1_link"/>
+      <child link="right_hand_index_pad_1"/>
+    </joint>
+
+  
+    <link name="right_hand_index_pad_2">
+      <collision>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/pad.STL"/>
+        </geometry>
+      </collision>
+      <inertial>
+        <mass value="0.0"/>
+        <origin rpy="0 0 0" xyz="0 0 0"/>
+        <inertia ixx="0.0" ixy="0.0" ixz="0.0" iyy="0.0" iyz="0.0" izz="0.0"/>
+      </inertial>
+      <visual>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/pad.STL"/>
+        </geometry>
+        <material name="Silicone">
+          <color rgba="0.980392 0.976471 0.964706 1"/>
+        </material>
+      </visual>
+    </link>
+
+    <joint name="right_hand_index_pad_2_joint" type="fixed">
+      <origin rpy="0. 0. 0." xyz="0.00525 0. -0.00865"/>
+      <parent link="right_hand_index_2_motor_link"/>
+      <child link="right_hand_index_pad_2"/>
+    </joint>
+
+
+
+  <!-- MIDDLE -->
+    <link name="right_hand_middle_base_link">
+      <collision>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_finger_base_link.STL"/>
+        </geometry>
+      </collision>
+      <inertial>
+        <mass value="0.01904"/>
+        <origin rpy="0 0 0" xyz="0.01338 0.00095 -0.00207"/>
+        <inertia ixx="1.11222e-06" ixy="-6.15726e-08" ixz="3.74767e-08" iyy="1.99382e-06" iyz="-5.80216e-09" izz="1.64591e-06"/>
+      </inertial>
+      <visual>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_finger_base_link.STL"/>
+        </geometry>
+        <material name="Black">
+          <color rgba="0.094118 0.094118 0.098039 1"/>
+        </material>
+      </visual>
+    </link>
+
+    <joint name="right_hand_middle_base_joint" type="fixed">
+      <origin rpy="0. 0. 0." xyz="-0.0107 0. 0.065"/>
+      <parent link="right_hand_base_link"/>
+      <child link="right_hand_middle_base_link"/>
+    </joint>
+
+
+    <link name="right_hand_middle_0_link">
+      <collision>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_finger_0_link.STL"/>
+        </geometry>
+      </collision>
+      <inertial>
+        <mass value="0.00473"/>
+        <origin rpy="0 0 0" xyz="-0.00353 0 0.00948"/>
+        <inertia ixx="3.44423e-07" ixy="0" ixz="-5.97066e-08" iyy="4.41123e-07" iyz="0" izz="5.6123e-07"/>
+      </inertial>
+      <visual>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_finger_0_link.STL"/>
+        </geometry>
+        <material name="MetallicRed">
+          <color rgba="0.784314 0.062745 0.180392 1"/>
+        </material>
+      </visual>
+    </link>
+
+    <!-- servo identified on the real hand (servo_right_paxini.json): kp=0.3493 N m/rad, kv=1.954 N m s/rad, armature=9.167e-05 kg m^2, delay=0.03259 s -->
+    <joint name="right_hand_middle_0_joint" type="revolute">
+      <axis xyz="1 0 0"/>
+      <limit effort="0.4495" lower="-0.261799" upper="0.4065" velocity="6.283"/>
+      <origin rpy="0. 0. 0." xyz="0.02325 0. 0.0047"/>
+      <parent link="right_hand_middle_base_link"/>
+      <child link="right_hand_middle_0_link"/>
+      <dynamics damping="0" friction="0.01833"/>
+    </joint>
+
+
+    <link name="right_hand_middle_1_link">
+      <collision>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_finger_1_link.STL"/>
+        </geometry>
+      </collision>
+      <inertial>
+        <mass value="0.03549"/>
+        <origin rpy="0 0 0" xyz="-0.00166 0 0.01675"/>
+        <inertia ixx="6.11309e-06" ixy="0" ixz="2.33055e-09" iyy="5.0525e-06" iyz="0" izz="2.09228e-06"/>
+      </inertial>
+      <visual>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_finger_1_link.STL"/>
+        </geometry>
+        <material name="Black">
+          <color rgba="0.094118 0.094118 0.098039 1"/>
+        </material>
+      </visual>
+    </link>
+
+    <!-- servo identified on the real hand (servo_right_paxini.json): kp=15.93 N m/rad, kv=0.7361 N m s/rad, armature=0.0004592 kg m^2, delay=0.03259 s -->
+    <joint name="right_hand_middle_1_joint" type="revolute">
+      <axis xyz="0 1 0"/>
+      <limit effort="0.4658" lower="-0.0614" upper="1.5708" velocity="6.283"/>
+      <origin rpy="0. 0. 0." xyz="0.002 0. 0.0195"/>
+      <parent link="right_hand_middle_0_link"/>
+      <child link="right_hand_middle_1_link"/>
+      <dynamics damping="0" friction="0.0002071"/>
+    </joint>
+
+
+    <link name="right_hand_middle_2_link">
+      <collision>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_finger_2_link.STL"/>
+        </geometry>
+      </collision>
+      <inertial>
+        <mass value="0.00300"/>
+        <origin rpy="0 0 0" xyz="-0.001461 -7.341e-07 0.00659653"/>
+        <inertia ixx="3.28644e-07" ixy="-3.6147e-13" ixz="8.87075e-09" iyy="8.25715e-08" iyz="4.64622e-13" izz="3.21886e-07"/>
+      </inertial>
+      <visual>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_finger_2_link.STL"/>
+        </geometry>
+        <material name="MetallicRed">
+          <color rgba="0.784314 0.062745 0.180392 1"/>
+        </material>
+      </visual>
+    </link>
+
+    <!-- servo identified on the real hand (servo_right_paxini.json): kp=0.7244 N m/rad, kv=0.01361 N m s/rad, armature=0.0001651 kg m^2, delay=0.03259 s -->
+    <joint name="right_hand_middle_2_joint" type="revolute">
+      <axis xyz="0 1 0"/>
+      <limit effort="0.1829" lower="-0.0400" upper="1.5850" velocity="6.283"/>
+      <origin rpy="0 0 0" xyz="0. 0. 0.0335"/>
+      <parent link="right_hand_middle_1_link"/>
+      <child link="right_hand_middle_2_link"/>
+      <dynamics damping="0" friction="4.92e-05"/>
+    </joint>
+
+
+    <link name="right_hand_middle_2_motor_link">
+      <collision>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_finger_2_motor_link.STL"/>
+        </geometry>
+      </collision>
+      <inertial>
+        <mass value="0.015"/>
+        <origin rpy="0 0 0" xyz="-0.00162989 1.77528e-08 -0.00677935"/>
+        <inertia ixx="1.09581e-06" ixy="-1.7035e-12" ixz="-2.77728e-09" iyy="7.59017e-07" iyz="-6.14868e-12" izz="7.71082e-07"/>
+      </inertial>
+      <visual>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_finger_2_motor_link.STL"/>
+        </geometry>
+        <material name="Black">
+          <color rgba="0.094118 0.094118 0.098039 1"/>
+        </material>
+      </visual>
+    </link> 
+
+    <joint name="right_hand_middle_2_motor_joint" type="fixed">
+      <origin rpy="0. 0. 0." xyz="0. 0. 0.0267"/>
+      <parent link="right_hand_middle_2_link"/>
+      <child link="right_hand_middle_2_motor_link"/>
+    </joint>
+
+
+    <link name="right_hand_middle_3_link">
+      <collision>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_finger_3_link.STL"/>
+        </geometry>
+      </collision>
+      <inertial>
+        <mass value="0.00719"/>
+        <origin rpy="0 0 0" xyz="-0.00137 0 0.00621"/>
+        <inertia ixx="7.3654e-07" ixy="0" ixz="2.227e-08" iyy="2.0117e-07" iyz="0" izz="7.1277e-07"/>
+      </inertial>
+      <visual>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_finger_3_link.STL"/>
+        </geometry>
+        <material name="MetallicRed">
+          <color rgba="0.784314 0.062745 0.180392 1"/>
+        </material>
+      </visual>
+    </link>
+
+    <!-- servo identified on the real hand (servo_right_paxini.json): kp=2.35 N m/rad, kv=0.07634 N m s/rad, armature=4.167e-05 kg m^2, delay=0.03259 s -->
+    <joint name="right_hand_middle_3_joint" type="revolute">
+      <axis xyz="0 1 0"/>
+      <limit effort="0.448" lower="-0.6862" upper="1.5708" velocity="6.283"/>
+      <origin rpy="0 0 0" xyz="0. 0. 0."/>
+      <parent link="right_hand_middle_2_motor_link"/>
+      <child link="right_hand_middle_3_link"/>
+      <dynamics damping="0" friction="0.0002574"/>
+    </joint>
+
+
+    <link name="right_hand_middle_3_tip_link">
+      <collision>
+        <origin rpy="1.5708 -1.5708 1.5708" xyz="-0.0126 0.0146 -0.0015"/>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/paxini_tip_visuals.stl" scale="0.001 0.001 0.001"/>
+        </geometry>
+      </collision>
+      <inertial>
+        <mass value="0.00719"/>
+        <origin rpy="0 0 0" xyz="-0.0030731 1.09213e-05 0.0142578"/>
+        <inertia ixx="8.32193e-07" ixy="1.28067e-10" ixz="3.02055e-08" iyy="7.20587e-07" iyz="7.48377e-11" izz="5.33728e-07"/>
+      </inertial>
+      <visual>
+        <origin rpy="1.5708 -1.5708 1.5708" xyz="-0.0126 0.0146 -0.0015"/>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/paxini_tip_visuals.stl" scale="0.001 0.001 0.001"/>
+        </geometry>
+        <material name="Silicone">
+          <color rgba="0.980392 0.976471 0.964706 1"/>
+        </material>
+      </visual>
+    </link>
+
+    <joint name="right_hand_middle_3_tip_joint" type="fixed">
+      <origin rpy="0. 0. 0." xyz="-0.002 0. 0.010"/>
+      <parent link="right_hand_middle_3_link"/>
+      <child link="right_hand_middle_3_tip_link"/>
+    </joint>
+
+    <link name="right_hand_middle_pad_0">
+      <collision>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/pad.STL"/>
+        </geometry>
+      </collision>
+      <inertial>
+        <mass value="0.0"/>
+        <origin rpy="0 0 0" xyz="0 0 0"/>
+        <inertia ixx="0.0" ixy="0.0" ixz="0.0" iyy="0.0" iyz="0.0" izz="0.0"/>
+      </inertial>
+      <visual>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/pad.STL"/>
+        </geometry>
+        <material name="Silicone">
+          <color rgba="0.980392 0.976471 0.964706 1"/>
+        </material>
+      </visual>
+    </link>
+
+    <joint name="right_hand_middle_pad_0_joint" type="fixed">
+      <origin rpy="0. 0. 0." xyz="0.00525 0. 0.00865"/>
+      <parent link="right_hand_middle_1_link"/>
+      <child link="right_hand_middle_pad_0"/>
+    </joint>
+
+  
+    <link name="right_hand_middle_pad_1">
+      <collision>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/pad.STL"/>
+        </geometry>
+      </collision>
+      <inertial>
+        <mass value="0.0"/>
+        <origin rpy="0 0 0" xyz="0 0 0"/>
+        <inertia ixx="0.0" ixy="0.0" ixz="0.0" iyy="0.0" iyz="0.0" izz="0.0"/>
+      </inertial>
+      <visual>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/pad.STL"/>
+        </geometry>
+        <material name="Silicone">
+          <color rgba="0.980392 0.976471 0.964706 1"/>
+        </material>
+      </visual>
+    </link>
+
+    <joint name="right_hand_middle_pad_1_joint" type="fixed">
+      <origin rpy="0. 0. 0." xyz="0.00525 0. 0.02485"/>
+      <parent link="right_hand_middle_1_link"/>
+      <child link="right_hand_middle_pad_1"/>
+    </joint>
+
+  
+    <link name="right_hand_middle_pad_2">
+      <collision>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/pad.STL"/>
+        </geometry>
+      </collision>
+      <inertial>
+        <mass value="0.0"/>
+        <origin rpy="0 0 0" xyz="0 0 0"/>
+        <inertia ixx="0.0" ixy="0.0" ixz="0.0" iyy="0.0" iyz="0.0" izz="0.0"/>
+      </inertial>
+      <visual>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/pad.STL"/>
+        </geometry>
+        <material name="Silicone">
+          <color rgba="0.980392 0.976471 0.964706 1"/>
+        </material>
+      </visual>
+    </link>
+
+    <joint name="right_hand_middle_pad_2_joint" type="fixed">
+      <origin rpy="0. 0. 0." xyz="0.00525 0. -0.00865"/>
+      <parent link="right_hand_middle_2_motor_link"/>
+      <child link="right_hand_middle_pad_2"/>
+    </joint>
+
+
+
+  <!-- RING -->
+    <link name="right_hand_ring_base_link">
+      <collision>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_finger_base_link.STL"/>
+        </geometry>
+      </collision>
+      <inertial>
+        <mass value="0.01904"/>
+        <origin rpy="0 0 0" xyz="0.01338 0.00095 -0.00207"/>
+        <inertia ixx="1.11222e-06" ixy="-6.15726e-08" ixz="3.74767e-08" iyy="1.99382e-06" iyz="-5.80216e-09" izz="1.64591e-06"/>
+      </inertial>
+      <visual>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_finger_base_link.STL"/>
+        </geometry>
+        <material name="Black">
+          <color rgba="0.094118 0.094118 0.098039 1"/>
+        </material>
+      </visual>
+    </link>
+
+    <joint name="right_hand_ring_base_joint" type="fixed">
+      <origin rpy="0.0873 0. 0." xyz="-0.0107 -0.02883 0.06375"/>
+      <parent link="right_hand_base_link"/>
+      <child link="right_hand_ring_base_link"/>
+    </joint>
+
+
+    <link name="right_hand_ring_0_link">
+      <collision>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_finger_0_link.STL"/>
+        </geometry>
+      </collision>
+      <inertial>
+        <mass value="0.00473"/>
+        <origin rpy="0 0 0" xyz="-0.00353 0 0.00948"/>
+        <inertia ixx="3.44423e-07" ixy="0" ixz="-5.97066e-08" iyy="4.41123e-07" iyz="0" izz="5.6123e-07"/>
+      </inertial>
+      <visual>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_finger_0_link.STL"/>
+        </geometry>
+        <material name="MetallicRed">
+          <color rgba="0.784314 0.062745 0.180392 1"/>
+        </material>
+      </visual>
+    </link>
+
+    <!-- servo identified on the real hand (servo_right_paxini.json): kp=0.3292 N m/rad, kv=1.911 N m s/rad, armature=8.999e-05 kg m^2, delay=0.04462 s -->
+    <joint name="right_hand_ring_0_joint" type="revolute">
+      <axis xyz="1 0 0"/>
+      <limit effort="0.4611" lower="-0.3225" upper="0.3329" velocity="6.283"/>
+      <origin rpy="0. 0. 0." xyz="0.02325 0. 0.0047"/>
+      <parent link="right_hand_ring_base_link"/>
+      <child link="right_hand_ring_0_link"/>
+      <dynamics damping="0" friction="0.02061"/>
+    </joint>
+
+
+    <link name="right_hand_ring_1_link">
+      <collision>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_finger_1_link.STL"/>
+        </geometry>
+      </collision>
+      <inertial>
+        <mass value="0.03549"/>
+        <origin rpy="0 0 0" xyz="-0.00166 0 0.01675"/>
+        <inertia ixx="6.11309e-06" ixy="0" ixz="2.33055e-09" iyy="5.0525e-06" iyz="0" izz="2.09228e-06"/>
+      </inertial>
+      <visual>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_finger_1_link.STL"/>
+        </geometry>
+        <material name="Black">
+          <color rgba="0.094118 0.094118 0.098039 1"/>
+        </material>
+      </visual>
+    </link>
+
+    <!-- servo identified on the real hand (servo_right_paxini.json): kp=3.548 N m/rad, kv=0.1186 N m s/rad, armature=0.0008853 kg m^2, delay=0.04462 s -->
+    <joint name="right_hand_ring_1_joint" type="revolute">
+      <axis xyz="0 1 0"/>
+      <limit effort="0.2609" lower="-0.0239" upper="1.5708" velocity="6.283"/>
+      <origin rpy="0. 0. 0." xyz="0.002 0. 0.0195"/>
+      <parent link="right_hand_ring_0_link"/>
+      <child link="right_hand_ring_1_link"/>
+      <dynamics damping="0" friction="1.962e-05"/>
+    </joint>
+
+
+    <link name="right_hand_ring_2_link">
+      <collision>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_finger_2_link.STL"/>
+        </geometry>
+      </collision>
+      <inertial>
+        <mass value="0.00300"/>
+        <origin rpy="0 0 0" xyz="-0.001461 -7.341e-07 0.00659653"/>
+        <inertia ixx="3.28644e-07" ixy="-3.6147e-13" ixz="8.87075e-09" iyy="8.25715e-08" iyz="4.64622e-13" izz="3.21886e-07"/>
+      </inertial>
+      <visual>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_finger_2_link.STL"/>
+        </geometry>
+        <material name="MetallicRed">
+          <color rgba="0.784314 0.062745 0.180392 1"/>
+        </material>
+      </visual>
+    </link>
+
+    <!-- servo identified on the real hand (servo_right_paxini.json): kp=16.84 N m/rad, kv=0.01719 N m s/rad, armature=2.938e-06 kg m^2, delay=0.04462 s -->
+    <joint name="right_hand_ring_2_joint" type="revolute">
+      <axis xyz="0 1 0"/>
+      <limit effort="0.1619" lower="-0.0230" upper="1.5746" velocity="6.283"/>
+      <origin rpy="0 0 0" xyz="0. 0. 0.0335"/>
+      <parent link="right_hand_ring_1_link"/>
+      <child link="right_hand_ring_2_link"/>
+      <dynamics damping="0" friction="0.0002307"/>
+    </joint>
+
+
+    <link name="right_hand_ring_2_motor_link">
+      <collision>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_finger_2_motor_link.STL"/>
+        </geometry>
+      </collision>
+      <inertial>
+        <mass value="0.015"/>
+        <origin rpy="0 0 0" xyz="-0.00162989 1.77528e-08 -0.00677935"/>
+        <inertia ixx="1.09581e-06" ixy="-1.7035e-12" ixz="-2.77728e-09" iyy="7.59017e-07" iyz="-6.14868e-12" izz="7.71082e-07"/>
+      </inertial>
+      <visual>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_finger_2_motor_link.STL"/>
+        </geometry>
+        <material name="Black">
+          <color rgba="0.094118 0.094118 0.098039 1"/>
+        </material>
+      </visual>
+    </link> 
+
+    <joint name="right_hand_ring_2_motor_joint" type="fixed">
+      <origin rpy="0. 0. 0." xyz="0. 0. 0.0267"/>
+      <parent link="right_hand_ring_2_link"/>
+      <child link="right_hand_ring_2_motor_link"/>
+    </joint>
+
+
+    <link name="right_hand_ring_3_link">
+      <collision>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_finger_3_link.STL"/>
+        </geometry>
+      </collision>
+      <inertial>
+        <mass value="0.00719"/>
+        <origin rpy="0 0 0" xyz="-0.00137 0 0.00621"/>
+        <inertia ixx="7.3654e-07" ixy="0" ixz="2.227e-08" iyy="2.0117e-07" iyz="0" izz="7.1277e-07"/>
+      </inertial>
+      <visual>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/right_hand_finger_3_link.STL"/>
+        </geometry>
+        <material name="MetallicRed">
+          <color rgba="0.784314 0.062745 0.180392 1"/>
+        </material>
+      </visual>
+    </link>
+
+    <!-- servo identified on the real hand (servo_right_paxini.json): kp=21.04 N m/rad, kv=0.06564 N m s/rad, armature=1.298e-05 kg m^2, delay=0.04462 s -->
+    <joint name="right_hand_ring_3_joint" type="revolute">
+      <axis xyz="0 1 0"/>
+      <limit effort="0.4294" lower="-0.6734" upper="1.5708" velocity="6.283"/>
+      <origin rpy="0 0 0" xyz="0. 0. 0."/>
+      <parent link="right_hand_ring_2_motor_link"/>
+      <child link="right_hand_ring_3_link"/>
+      <dynamics damping="0" friction="0.0001738"/>
+    </joint>
+
+
+    <link name="right_hand_ring_3_tip_link">
+      <collision>
+        <origin rpy="1.5708 -1.5708 1.5708" xyz="-0.0126 0.0146 -0.0015"/>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/paxini_tip_visuals.stl" scale="0.001 0.001 0.001"/>
+        </geometry>
+      </collision>
+      <inertial>
+        <mass value="0.00719"/>
+        <origin rpy="0 0 0" xyz="-0.0030731 1.09213e-05 0.0142578"/>
+        <inertia ixx="8.32193e-07" ixy="1.28067e-10" ixz="3.02055e-08" iyy="7.20587e-07" iyz="7.48377e-11" izz="5.33728e-07"/>
+      </inertial>
+      <visual>
+        <origin rpy="1.5708 -1.5708 1.5708" xyz="-0.0126 0.0146 -0.0015"/>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/paxini_tip_visuals.stl" scale="0.001 0.001 0.001"/>
+        </geometry>
+        <material name="Silicone">
+          <color rgba="0.980392 0.976471 0.964706 1"/>
+        </material>
+      </visual>
+    </link>
+
+    <joint name="right_hand_ring_3_tip_joint" type="fixed">
+      <origin rpy="0. 0. 0." xyz="-0.002 0. 0.010"/>
+      <parent link="right_hand_ring_3_link"/>
+      <child link="right_hand_ring_3_tip_link"/>
+    </joint>
+
+    <link name="right_hand_ring_pad_0">
+      <collision>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/pad.STL"/>
+        </geometry>
+      </collision>
+      <inertial>
+        <mass value="0.0"/>
+        <origin rpy="0 0 0" xyz="0 0 0"/>
+        <inertia ixx="0.0" ixy="0.0" ixz="0.0" iyy="0.0" iyz="0.0" izz="0.0"/>
+      </inertial>
+      <visual>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/pad.STL"/>
+        </geometry>
+        <material name="Silicone">
+          <color rgba="0.980392 0.976471 0.964706 1"/>
+        </material>
+      </visual>
+    </link>
+
+    <joint name="right_hand_ring_pad_0_joint" type="fixed">
+      <origin rpy="0. 0. 0." xyz="0.00525 0. 0.00865"/>
+      <parent link="right_hand_ring_1_link"/>
+      <child link="right_hand_ring_pad_0"/>
+    </joint>
+
+  
+    <link name="right_hand_ring_pad_1">
+      <collision>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/pad.STL"/>
+        </geometry>
+      </collision>
+      <inertial>
+        <mass value="0.0"/>
+        <origin rpy="0 0 0" xyz="0 0 0"/>
+        <inertia ixx="0.0" ixy="0.0" ixz="0.0" iyy="0.0" iyz="0.0" izz="0.0"/>
+      </inertial>
+      <visual>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/pad.STL"/>
+        </geometry>
+        <material name="Silicone">
+          <color rgba="0.980392 0.976471 0.964706 1"/>
+        </material>
+      </visual>
+    </link>
+
+    <joint name="right_hand_ring_pad_1_joint" type="fixed">
+      <origin rpy="0. 0. 0." xyz="0.00525 0. 0.02485"/>
+      <parent link="right_hand_ring_1_link"/>
+      <child link="right_hand_ring_pad_1"/>
+    </joint>
+
+  
+    <link name="right_hand_ring_pad_2">
+      <collision>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/pad.STL"/>
+        </geometry>
+      </collision>
+      <inertial>
+        <mass value="0.0"/>
+        <origin rpy="0 0 0" xyz="0 0 0"/>
+        <inertia ixx="0.0" ixy="0.0" ixz="0.0" iyy="0.0" iyz="0.0" izz="0.0"/>
+      </inertial>
+      <visual>
+        <geometry>
+          <mesh filename="01_kistar_hand_stl/pad.STL"/>
+        </geometry>
+        <material name="Silicone">
+          <color rgba="0.980392 0.976471 0.964706 1"/>
+        </material>
+      </visual>
+    </link>
+
+    <joint name="right_hand_ring_pad_2_joint" type="fixed">
+      <origin rpy="0. 0. 0." xyz="0.00525 0. -0.00865"/>
+      <parent link="right_hand_ring_2_motor_link"/>
+      <child link="right_hand_ring_pad_2"/>
+    </joint>
+
+</robot>

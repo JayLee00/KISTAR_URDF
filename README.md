@@ -37,6 +37,13 @@ each robot lives under `robots/hands/<model_name>/` together with its meshes.
 
 ---
 
+> **2026-12-21 — sim-to-real update.** Link inertias were repaired (SolidWorks export errors), the right hand's joint servo,
+> friction, force limit and command delay were identified from real-hand recordings, a Paxini-fingertip variant
+> (`kistar_hand_right_paxini*.urdf/.xml`) was added, and the Franka-bracket MJCF orientation bug was fixed.
+> Details, values and validation: [`robots/hands/kistar_hand/SYSID.md`](robots/hands/kistar_hand/SYSID.md).
+
+---
+
 ## Repository Layout
 
 ```
@@ -127,7 +134,7 @@ robot.show()
 | Actuators         | 16 position actuators per hand                                       |
 | Mimic / Coupling  | none (all joints independently actuated)                             |
 | Sensors           | thumb 2 / index, middle, ring 3 each (modeled as welded bodies)      |
-| PD gains (MJCF)   | `kp=30`, `kv=0.7`, force range ± 100 N·m                             |
+| PD gains (MJCF)   | right hand: **identified on the real hand** (per joint, see [`SYSID.md`](robots/hands/kistar_hand/SYSID.md)); left hand: preview `kp=30`, `kv=0.7`, ± 100 N·m |
 | Contact (MJCF)    | disabled (kinematic preview by default)                              |
 
 ### KISTAR-SON

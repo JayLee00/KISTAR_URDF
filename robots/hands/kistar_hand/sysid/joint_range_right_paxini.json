@@ -1,0 +1,232 @@
+{
+ "hand_format": "rss",
+ "files": [
+  "07_RSS_exp_20261126_034204_t1_free_armhand_cube_jaesung.h5",
+  "07_RSS_exp_20261126_034623_t2_pick_armhand_cube_jaesung.h5",
+  "07_RSS_exp_20261126_035753_t6_trans_hand_cube_jaesung.h5",
+  "07_RSS_exp_20261126_040147_t7_trans_arm_cube_jaesung.h5",
+  "07_RSS_exp_20261126_041026_t7_trans_arm_cube_jaesung.h5",
+  "07_RSS_exp_20261126_041410_t7_trans_arm_cube_jaesung.h5",
+  "07_RSS_exp_20261126_041736_t7_trans_arm_cube_jaesung.h5",
+  "07_RSS_exp_20261126_042032_t8_trans_armhand_cube_jaesung.h5",
+  "07_RSS_exp_20261126_042318_t2_pick_armhand_cube_jaesung.h5",
+  "07_RSS_exp_20261126_043146_t3_rot_hand_cyl_jaesung.h5",
+  "07_RSS_exp_20261126_043358_t3_rot_hand_cyl_jaesung.h5",
+  "07_RSS_exp_20261126_043739_t4_rot_arm_cyl_jaesung.h5",
+  "07_RSS_exp_20261126_044011_t5_rot_armhand_cyl_jaesung.h5",
+  "07_RSS_exp_20261127_023714_t1_free_armhand_cube_jaesung.h5",
+  "07_RSS_exp_20261127_023957_t2_pick_armhand_cube_jaesung.h5",
+  "07_RSS_exp_20261127_024335_t6_trans_hand_cube_jaesung.h5",
+  "07_RSS_exp_20261127_024801_t7_trans_arm_cube_jaesung.h5",
+  "07_RSS_exp_20261127_030251_t8_trans_armhand_cube_jaesung.h5",
+  "07_RSS_exp_20261127_031845_t3_rot_hand_cyl_jaesung.h5",
+  "07_RSS_exp_20261127_033517_t4a_rot_arm_cyl_top_jaesung.h5",
+  "07_RSS_exp_20261127_033531_t4b_rot_arm_cyl_side_jaesung.h5",
+  "07_RSS_exp_20261127_033737_t3_rot_hand_cyl_jaesung.h5",
+  "07_RSS_exp_20261127_034643_t4a_rot_arm_cyl_top_jaesung.h5",
+  "07_RSS_exp_20261127_035044_t5_rot_armhand_cyl_jaesung.h5",
+  "07_RSS_exp_20261127_035558_t6_trans_hand_cube_jaesung.h5",
+  "07_RSS_exp_20261127_035838_t7_trans_arm_cube_jaesung.h5",
+  "07_RSS_exp_20261127_040112_t8_trans_armhand_cube_jaesung.h5",
+  "07_RSS_exp_20261127_040522_t2_pick_armhand_cube_jaesung.h5"
+ ],
+ "margin_deg": 2.0,
+ "observed_p01_p999_rad": {
+  "right_hand_thumb_0_joint": [
+   0.6523253300483689,
+   1.2958302705663953
+  ],
+  "right_hand_thumb_1_joint": [
+   -1.569262346007011,
+   -0.11811652066719437
+  ],
+  "right_hand_thumb_2_joint": [
+   0.2427524596829027,
+   1.3199252737921823
+  ],
+  "right_hand_thumb_3_joint": [
+   0.11619904468233731,
+   1.2333205534600555
+  ],
+  "right_hand_index_0_joint": [
+   -0.3938495672896384,
+   0.3647039323198112
+  ],
+  "right_hand_index_1_joint": [
+   0.02977226612167847,
+   1.1696603507628014
+  ],
+  "right_hand_index_2_joint": [
+   -0.02531068300011308,
+   1.5550730237190686
+  ],
+  "right_hand_index_3_joint": [
+   -0.7884661249732196,
+   0.6512124269868018
+  ],
+  "right_hand_middle_0_joint": [
+   -0.15915050674313527,
+   0.3716068458652966
+  ],
+  "right_hand_middle_1_joint": [
+   -0.02646116859102731,
+   0.9944030457468669
+  ],
+  "right_hand_middle_2_joint": [
+   -0.005125796802719865,
+   1.5500875861584404
+  ],
+  "right_hand_middle_3_joint": [
+   -0.6513152036995462,
+   0.9108010928070994
+  ],
+  "right_hand_ring_0_joint": [
+   -0.2876213977285577,
+   0.29797576804678577
+  ],
+  "right_hand_ring_1_joint": [
+   0.010981001470079368,
+   1.0856749026260626
+  ],
+  "right_hand_ring_2_joint": [
+   0.011888351106113719,
+   1.5397332158402124
+  ],
+  "right_hand_ring_3_joint": [
+   -0.6385195029573981,
+   0.8973787609131001
+  ]
+ },
+ "widened": {
+  "right_hand_thumb_1_joint": {
+   "old_deg": [
+    -90.0,
+    90.0
+   ],
+   "new_deg": [
+    -91.91,
+    90.0
+   ]
+  },
+  "right_hand_index_0_joint": {
+   "old_deg": [
+    -15.0,
+    15.0
+   ],
+   "new_deg": [
+    -24.57,
+    22.9
+   ]
+  },
+  "right_hand_index_1_joint": {
+   "old_deg": [
+    0.0,
+    90.0
+   ],
+   "new_deg": [
+    -0.29,
+    90.0
+   ]
+  },
+  "right_hand_index_2_joint": {
+   "old_deg": [
+    0.0,
+    90.0
+   ],
+   "new_deg": [
+    -3.45,
+    91.1
+   ]
+  },
+  "right_hand_index_3_joint": {
+   "old_deg": [
+    0.0,
+    90.0
+   ],
+   "new_deg": [
+    -47.18,
+    90.0
+   ]
+  },
+  "right_hand_middle_0_joint": {
+   "old_deg": [
+    -15.0,
+    15.0
+   ],
+   "new_deg": [
+    -15.0,
+    23.29
+   ]
+  },
+  "right_hand_middle_1_joint": {
+   "old_deg": [
+    0.0,
+    90.0
+   ],
+   "new_deg": [
+    -3.52,
+    90.0
+   ]
+  },
+  "right_hand_middle_2_joint": {
+   "old_deg": [
+    0.0,
+    90.0
+   ],
+   "new_deg": [
+    -2.29,
+    90.81
+   ]
+  },
+  "right_hand_middle_3_joint": {
+   "old_deg": [
+    0.0,
+    90.0
+   ],
+   "new_deg": [
+    -39.32,
+    90.0
+   ]
+  },
+  "right_hand_ring_0_joint": {
+   "old_deg": [
+    -15.0,
+    15.0
+   ],
+   "new_deg": [
+    -18.48,
+    19.07
+   ]
+  },
+  "right_hand_ring_1_joint": {
+   "old_deg": [
+    0.0,
+    90.0
+   ],
+   "new_deg": [
+    -1.37,
+    90.0
+   ]
+  },
+  "right_hand_ring_2_joint": {
+   "old_deg": [
+    0.0,
+    90.0
+   ],
+   "new_deg": [
+    -1.32,
+    90.22
+   ]
+  },
+  "right_hand_ring_3_joint": {
+   "old_deg": [
+    0.0,
+    90.0
+   ],
+   "new_deg": [
+    -38.58,
+    90.0
+   ]
+  }
+ }
+}

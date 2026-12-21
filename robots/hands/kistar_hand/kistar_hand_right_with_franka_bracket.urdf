@@ -94,8 +94,8 @@
       </collision>
       <inertial>
         <mass value="0.01904"/>
-        <origin rpy="0 0 0" xyz="0.01002 0.00044 0.00000"/>
-        <inertia ixx="0.00000107197" ixy="0.00000008151" ixz="0.00000000000" iyy="0.00000344968" iyz="0.00000000000" izz="0.00000315305"/>
+        <origin rpy="0 0 0" xyz="0.01002 0.00044 0"/>
+        <inertia ixx="1.06828e-06" ixy="2.43355e-09" ixz="0" iyy="1.53806e-06" iyz="0" izz="1.23774e-06"/>
       </inertial>
       <visual>
         <geometry>
@@ -123,8 +123,8 @@
       </collision>
       <inertial>
         <mass value="0.02423"/>
-        <origin rpy="0 0 0" xyz="-0.00714 0.00000 0.02081"/>
-        <inertia ixx="0.00001317338" ixy="0.00000000000" ixz="-0.00000386319" iyy="0.00001497641" iyz="0.00000000000" izz="0.00000318767"/>
+        <origin rpy="0 0 0" xyz="-0.00752901 0.0214321 5.00978e-10"/>
+        <inertia ixx="2.49257e-06" ixy="2.1167e-07" ixz="-8.53405e-14" iyy="1.87944e-06" iyz="3.42209e-13" izz="3.08151e-06"/>
       </inertial>
       <visual>
         <geometry>
@@ -136,13 +136,14 @@
       </visual>
     </link>
 
+    <!-- servo identified on the real hand (servo_right_tactile.json): kp=8.747 N m/rad, kv=0.7988 N m s/rad, armature=0.003684 kg m^2, delay=0.04616 s -->
     <joint name="right_hand_thumb_0_joint" type="revolute">
       <axis xyz="0 0 -1"/>
-      <limit effort="0.2" lower="0." upper="1.5708" velocity="6.283"/>
+      <limit effort="0.09145" lower="0." upper="1.5708" velocity="6.283"/>
       <origin rpy="0. 0. 0." xyz="0.0197 0.002 0."/>
       <parent link="right_hand_thumb_base_link"/>
       <child link="right_hand_thumb_0_link"/>
-      <dynamics damping="0.0414019" friction="0.0523963"/>
+      <dynamics damping="0" friction="2.682e-05"/>
     </joint>
 
     <link name="right_hand_thumb_1_link">
@@ -153,8 +154,8 @@
       </collision>
       <inertial>
       <mass value="0.00191"/>
-        <origin rpy="0 0 0" xyz="0.00043 0.00000 0.00345"/>
-        <inertia ixx="0.00000023689" ixy="0.00000000000" ixz="0.00000000784" iyy="0.00000007651" iyz="0.00000000000" izz="0.00000021019"/>
+        <origin rpy="0 0 0" xyz="-0.00157942 0.00344079 -1.52699e-08"/>
+        <inertia ixx="2.1398e-07" ixy="-5.01647e-09" ixz="9.52771e-15" iyy="2.097e-07" iyz="2.62107e-13" izz="5.32929e-08"/>
       </inertial>
       <visual>
         <geometry>
@@ -166,13 +167,14 @@
       </visual>
     </link>
 
+    <!-- servo identified on the real hand (servo_right_tactile.json): kp=2.556 N m/rad, kv=0.006068 N m s/rad, armature=3.401e-06 kg m^2, delay=0.04616 s -->
     <joint name="right_hand_thumb_1_joint" type="revolute">
       <axis xyz="0 1 0"/>
-      <limit effort="0.2" lower="-1.5708" upper="1.5708" velocity="6.283"/>
+      <limit effort="0.09667" lower="-1.6697" upper="1.5708" velocity="6.283"/>
       <origin rpy="0. 0. 0." xyz="0. 0.036 0."/>
       <parent link="right_hand_thumb_0_link"/>
       <child link="right_hand_thumb_1_link"/>
-      <dynamics damping="0.00587541" friction="0.0150275"/>
+      <dynamics damping="0" friction="0.01804"/>
     </joint>
 
 
@@ -184,8 +186,8 @@
       </collision>
       <inertial>
         <mass value="0.01827"/>
-        <origin rpy="0 0 0" xyz="-0.00154 0.00021 0.01842"/>
-        <inertia ixx="0.00000796138" ixy="-0.00000001114" ixz="-0.00000053085" iyy="0.00000752132" iyz="0.00000001719" izz="0.00000105696"/>
+        <origin rpy="0 0 0" xyz="-0.00166406 0.0167509 -1.26058e-07"/>
+        <inertia ixx="3.13791e-06" ixy="-2.383e-11" ixz="5.20091e-12" iyy="1.07556e-06" iyz="1.34245e-11" izz="2.59207e-06"/>
       </inertial>
       <visual>
         <geometry>
@@ -197,13 +199,14 @@
       </visual>
     </link>
 
+    <!-- servo identified on the real hand (servo_right_tactile.json): kp=3.576 N m/rad, kv=0.003583 N m s/rad, armature=3.933e-05 kg m^2, delay=0.04616 s -->
     <joint name="right_hand_thumb_2_joint" type="revolute">
       <axis xyz="0 0 -1"/>
-      <limit effort="0.2" lower="0" upper="1.5708" velocity="6.283"/>
+      <limit effort="0.1834" lower="0" upper="1.5781" velocity="6.283"/>
       <origin rpy="0. 0. 0." xyz="0. 0.0102 0."/>
       <parent link="right_hand_thumb_1_link"/>
       <child link="right_hand_thumb_2_link"/>
-      <dynamics damping="0.010638" friction="0.00616359"/>
+      <dynamics damping="0" friction="0.01024"/>
     </joint>
 
 
@@ -215,8 +218,8 @@
       </collision>
     <inertial>
         <mass value="0.00719"/>
-        <origin rpy="0 0 0" xyz="-0.00190 0.00000 0.01626"/>
-      <inertia ixx="0.00073654000" ixy="0.00000000000" ixz="-0.00002227000" iyy="0.00020117000" iyz="0.00000000000" izz="0.00071277000"/>    </inertial>
+        <origin rpy="0 0 0" xyz="-0.00137658 0.00621995 -7.55604e-08"/>
+      <inertia ixx="7.35604e-07" ixy="2.21297e-08" ixz="-2.31522e-12" iyy="7.12329e-07" iyz="-1.35022e-12" izz="2.00497e-07"/>    </inertial>
       <visual>
         <geometry>
           <mesh filename="01_kistar_hand_stl/right_hand_thumb_3_link.STL"/>
@@ -227,13 +230,14 @@
       </visual>
     </link>
 
+    <!-- servo identified on the real hand (servo_right_tactile.json): kp=0.5185 N m/rad, kv=0.001506 N m s/rad, armature=2.008e-05 kg m^2, delay=0.04616 s -->
     <joint name="right_hand_thumb_3_joint" type="revolute">
       <axis xyz="0 0 -1"/>
-      <limit effort="0.2" lower="0" upper="1.5708" velocity="6.283"/>
+      <limit effort="0.5118" lower="0" upper="1.5708" velocity="6.283"/>
       <origin rpy="0. 0. 0." xyz="0. 0.0335 0."/>
       <parent link="right_hand_thumb_2_link"/>
       <child link="right_hand_thumb_3_link"/>
-      <dynamics damping="0.0226948" friction="0.0227036"/>
+      <dynamics damping="0" friction="0.002176"/>
     </joint>  
 
 
@@ -245,8 +249,8 @@
       </collision>
     <inertial>
         <mass value="0.00719"/>
-        <origin rpy="0 0 0" xyz="-0. 0. 0.00816"/>
-        <inertia ixx="0.00030378000" ixy="0.00000000000" ixz="0.00000000000" iyy="0.00030378000" iyz="0.00000000000" izz="0.00027029000"/>    </inertial>
+        <origin rpy="0 0 0" xyz="-0.002 0.0181484 6.93843e-07"/>
+        <inertia ixx="3.0272e-07" ixy="-2.38667e-13" ixz="-3.26536e-13" iyy="2.68967e-07" iyz="1.39389e-11" izz="3.02818e-07"/>    </inertial>
       <visual>
         <geometry>
           <mesh filename="01_kistar_hand_stl/right_hand_thumb_3_tip_link.STL"/>
@@ -330,8 +334,7 @@
       <inertial>
         <mass value="0.01904"/>
         <origin rpy="0 0 0" xyz="0.01338 0.00095 -0.00207"/>
-        <inertia ixx="0.00000121099" ixy="0.00000030359" ixz="-0.00000056482" 
-        iyy="0.00000548403" iyz="-0.00000003164" izz="0.00000507172"/>
+        <inertia ixx="1.11222e-06" ixy="-6.15726e-08" ixz="3.74767e-08" iyy="1.99382e-06" iyz="-5.80216e-09" izz="1.64591e-06"/>
       </inertial>
       <visual>
         <geometry>
@@ -358,9 +361,8 @@
       </collision>
       <inertial>
         <mass value="0.00473"/>
-        <origin rpy="0 0 0" xyz="-0.00353 0.00000 0.00948"/>
-        <inertia ixx="0.00000076951" ixy="0.00000000000" ixz="-0.00000009858" 
-        iyy="0.00000092515" iyz="0.00000000000" izz="0.00000062017"/>
+        <origin rpy="0 0 0" xyz="-0.00353 0 0.00948"/>
+        <inertia ixx="3.44423e-07" ixy="0" ixz="-5.97066e-08" iyy="4.41123e-07" iyz="0" izz="5.6123e-07"/>
       </inertial>
       <visual>
         <geometry>
@@ -372,13 +374,14 @@
       </visual>
     </link>
 
+    <!-- servo identified on the real hand (servo_right_tactile.json): kp=2.706 N m/rad, kv=0.002975 N m s/rad, armature=1.107e-06 kg m^2, delay=0.04726 s -->
     <joint name="right_hand_index_0_joint" type="revolute">
       <axis xyz="1 0 0"/>
-      <limit effort="0.2" lower="-0.261799" upper="0.261799" velocity="6.283"/>
+      <limit effort="0.1846" lower="-0.4230" upper="0.3313" velocity="6.283"/>
       <origin rpy="0. 0. 0." xyz="0.02325 0. 0.0047"/>
       <parent link="right_hand_index_base_link"/>
       <child link="right_hand_index_0_link"/>
-      <dynamics damping="0.0414019" friction="0.0523963"/>
+      <dynamics damping="0" friction="0.02456"/>
     </joint>
 
 
@@ -390,9 +393,8 @@
       </collision>
       <inertial>
         <mass value="0.03549"/>
-        <origin rpy="0 0 0" xyz="-0.00166 0.00000 0.01675"/>
-        <inertia ixx="0.00001607025" ixy="0.00000000000" ixz="-0.00000098913"
-        iyy="0.00001510746" iyz="0.00000000000" izz="0.00000219008"/>
+        <origin rpy="0 0 0" xyz="-0.00166 0 0.01675"/>
+        <inertia ixx="6.11309e-06" ixy="0" ixz="2.33055e-09" iyy="5.0525e-06" iyz="0" izz="2.09228e-06"/>
       </inertial>
       <visual>
         <geometry>
@@ -404,13 +406,14 @@
       </visual>
     </link>
 
+    <!-- servo identified on the real hand (servo_right_tactile.json): kp=2.329 N m/rad, kv=0.008946 N m s/rad, armature=1.205e-05 kg m^2, delay=0.04726 s -->
     <joint name="right_hand_index_1_joint" type="revolute">
       <axis xyz="0 1 0"/>
-      <limit effort="0.2" lower="0" upper="1.5708" velocity="6.283"/>
+      <limit effort="0.1262" lower="-0.0706" upper="1.5708" velocity="6.283"/>
       <origin rpy="0. 0. 0." xyz="0.002 0. 0.0195"/>
       <parent link="right_hand_index_0_link"/>
       <child link="right_hand_index_1_link"/>
-      <dynamics damping="0.00587541" friction="0.0150275"/>
+      <dynamics damping="0" friction="0.02416"/>
     </joint>
 
 
@@ -422,9 +425,8 @@
       </collision>
       <inertial>
         <mass value="0.00300"/>
-        <origin rpy="0 0 0" xyz="-0.00146 0.0 0.00659"/>
-        <inertia ixx="0.00200547000" ixy="0.00000000000" ixz="-0.00005438000" 
-        iyy="0.00050465000" iyz="0.00000000000" izz="0.00196277000"/>
+        <origin rpy="0 0 0" xyz="-0.001461 -7.341e-07 0.00659653"/>
+        <inertia ixx="3.28644e-07" ixy="-3.6147e-13" ixz="8.87075e-09" iyy="8.25715e-08" iyz="4.64622e-13" izz="3.21886e-07"/>
       </inertial>
       <visual>
         <geometry>
@@ -436,13 +438,14 @@
       </visual>
     </link>
 
+    <!-- servo identified on the real hand (servo_right_tactile.json): kp=11.42 N m/rad, kv=0.02236 N m s/rad, armature=5.32e-06 kg m^2, delay=0.04726 s -->
     <joint name="right_hand_index_2_joint" type="revolute">
       <axis xyz="0 1 0"/>
-      <limit effort="0.2" lower="0" upper="1.5708" velocity="6.283"/>
+      <limit effort="0.566" lower="-0.0529" upper="1.6138" velocity="6.283"/>
       <origin rpy="0 0 0" xyz="0. 0. 0.0335"/>
       <parent link="right_hand_index_1_link"/>
       <child link="right_hand_index_2_link"/>
-      <dynamics damping="0.010638" friction="0.00616359"/>
+      <dynamics damping="0" friction="5.218e-05"/>
     </joint>
 
 
@@ -454,9 +457,8 @@
       </collision>
       <inertial>
         <mass value="0.015"/>
-        <origin rpy="0 0 0" xyz="-0.00163 0. 0.00677"/>
-        <inertia ixx="0.00041537000" ixy="0.00000000000" ixz="0.00000109000" 
-        iyy="0.00028785000" iyz="0.00000000000" izz="0.00029216000"/>
+        <origin rpy="0 0 0" xyz="-0.00162989 1.77528e-08 -0.00677935"/>
+        <inertia ixx="1.09581e-06" ixy="-1.7035e-12" ixz="-2.77728e-09" iyy="7.59017e-07" iyz="-6.14868e-12" izz="7.71082e-07"/>
       </inertial>
       <visual>
         <geometry>
@@ -483,9 +485,8 @@
       </collision>
       <inertial>
         <mass value="0.00719"/>
-        <origin rpy="0 0 0" xyz="-0.00137 0.00000 0.00621"/>
-        <inertia ixx="0.00073654000" ixy="0.00000000000" ixz="-0.00002227000"
-        iyy="0.00020117000" iyz="0.00000000000" izz="0.00071277000"/>
+        <origin rpy="0 0 0" xyz="-0.00137 0 0.00621"/>
+        <inertia ixx="7.3654e-07" ixy="0" ixz="2.227e-08" iyy="2.0117e-07" iyz="0" izz="7.1277e-07"/>
       </inertial>
       <visual>
         <geometry>
@@ -497,13 +498,14 @@
       </visual>
     </link>
 
+    <!-- servo identified on the real hand (servo_right_tactile.json): kp=36.64 N m/rad, kv=0.3135 N m s/rad, armature=0.0002833 kg m^2, delay=0.04726 s -->
     <joint name="right_hand_index_3_joint" type="revolute">
       <axis xyz="0 1 0"/>
-      <limit effort="0.2" lower="0" upper="1.5708" velocity="6.283"/>
+      <limit effort="0.4196" lower="-0.7524" upper="1.5708" velocity="6.283"/>
       <origin rpy="0 0 0" xyz="0. 0. 0."/>
       <parent link="right_hand_index_2_motor_link"/>
       <child link="right_hand_index_3_link"/>
-      <dynamics damping="0.0226948" friction="0.0227036"/>
+      <dynamics damping="0" friction="0.0088"/>
     </joint>
 
 
@@ -515,9 +517,8 @@
       </collision>
       <inertial>
         <mass value="0.00719"/>
-        <origin rpy="0 0 0" xyz="0. 0.00000 0.00816"/>
-        <inertia ixx="0.00030378000" ixy="0.00000000000" ixz="0.00000000000"
-        iyy="0.00030378000" iyz="0.00000000000" izz="0.00027029000"/>
+        <origin rpy="0 0 0" xyz="0 0 0.00816"/>
+        <inertia ixx="3.0378e-07" ixy="0" ixz="0" iyy="3.0378e-07" iyz="0" izz="2.7029e-07"/>
       </inertial>
       <visual>
         <geometry>
@@ -630,8 +631,7 @@
       <inertial>
         <mass value="0.01904"/>
         <origin rpy="0 0 0" xyz="0.01338 0.00095 -0.00207"/>
-        <inertia ixx="0.00000121099" ixy="0.00000030359" ixz="-0.00000056482" 
-        iyy="0.00000548403" iyz="-0.00000003164" izz="0.00000507172"/>
+        <inertia ixx="1.11222e-06" ixy="-6.15726e-08" ixz="3.74767e-08" iyy="1.99382e-06" iyz="-5.80216e-09" izz="1.64591e-06"/>
       </inertial>
       <visual>
         <geometry>
@@ -658,9 +658,8 @@
       </collision>
       <inertial>
         <mass value="0.00473"/>
-        <origin rpy="0 0 0" xyz="-0.00353 0.00000 0.00948"/>
-        <inertia ixx="0.00000076951" ixy="0.00000000000" ixz="-0.00000009858" 
-        iyy="0.00000092515" iyz="0.00000000000" izz="0.00000062017"/>
+        <origin rpy="0 0 0" xyz="-0.00353 0 0.00948"/>
+        <inertia ixx="3.44423e-07" ixy="0" ixz="-5.97066e-08" iyy="4.41123e-07" iyz="0" izz="5.6123e-07"/>
       </inertial>
       <visual>
         <geometry>
@@ -672,13 +671,14 @@
       </visual>
     </link>
 
+    <!-- servo identified on the real hand (servo_right_tactile.json): kp=6.123 N m/rad, kv=0.1281 N m s/rad, armature=1.005e-05 kg m^2, delay=0.04082 s -->
     <joint name="right_hand_middle_0_joint" type="revolute">
       <axis xyz="1 0 0"/>
-      <limit effort="0.2" lower="-0.261799" upper="0.261799" velocity="6.283"/>
+      <limit effort="0.585" lower="-0.3390" upper="0.4587" velocity="6.283"/>
       <origin rpy="0. 0. 0." xyz="0.02325 0. 0.0047"/>
       <parent link="right_hand_middle_base_link"/>
       <child link="right_hand_middle_0_link"/>
-      <dynamics damping="0.0414019" friction="0.0523963"/>
+      <dynamics damping="0" friction="0.008763"/>
     </joint>
 
 
@@ -690,9 +690,8 @@
       </collision>
       <inertial>
         <mass value="0.03549"/>
-        <origin rpy="0 0 0" xyz="-0.00166 0.00000 0.01675"/>
-        <inertia ixx="0.00001607025" ixy="0.00000000000" ixz="-0.00000098913"
-        iyy="0.00001510746" iyz="0.00000000000" izz="0.00000219008"/>
+        <origin rpy="0 0 0" xyz="-0.00166 0 0.01675"/>
+        <inertia ixx="6.11309e-06" ixy="0" ixz="2.33055e-09" iyy="5.0525e-06" iyz="0" izz="2.09228e-06"/>
       </inertial>
       <visual>
         <geometry>
@@ -704,13 +703,14 @@
       </visual>
     </link>
 
+    <!-- servo identified on the real hand (servo_right_tactile.json): kp=74.45 N m/rad, kv=1.195 N m s/rad, armature=0.0001127 kg m^2, delay=0.04082 s -->
     <joint name="right_hand_middle_1_joint" type="revolute">
       <axis xyz="0 1 0"/>
-      <limit effort="0.2" lower="0" upper="1.5708" velocity="6.283"/>
+      <limit effort="0.9619" lower="-0.1829" upper="1.5708" velocity="6.283"/>
       <origin rpy="0. 0. 0." xyz="0.002 0. 0.0195"/>
       <parent link="right_hand_middle_0_link"/>
       <child link="right_hand_middle_1_link"/>
-      <dynamics damping="0.00587541" friction="0.0150275"/>
+      <dynamics damping="0" friction="0.002549"/>
     </joint>
 
 
@@ -722,9 +722,8 @@
       </collision>
       <inertial>
         <mass value="0.00300"/>
-        <origin rpy="0 0 0" xyz="-0.00146 0.0 0.00659"/>
-        <inertia ixx="0.00200547000" ixy="0.00000000000" ixz="-0.00005438000" 
-        iyy="0.00050465000" iyz="0.00000000000" izz="0.00196277000"/>
+        <origin rpy="0 0 0" xyz="-0.001461 -7.341e-07 0.00659653"/>
+        <inertia ixx="3.28644e-07" ixy="-3.6147e-13" ixz="8.87075e-09" iyy="8.25715e-08" iyz="4.64622e-13" izz="3.21886e-07"/>
       </inertial>
       <visual>
         <geometry>
@@ -736,13 +735,14 @@
       </visual>
     </link>
 
+    <!-- servo identified on the real hand (servo_right_tactile.json): kp=24.64 N m/rad, kv=0.08025 N m s/rad, armature=3.024e-05 kg m^2, delay=0.04082 s -->
     <joint name="right_hand_middle_2_joint" type="revolute">
       <axis xyz="0 1 0"/>
-      <limit effort="0.2" lower="0" upper="1.5708" velocity="6.283"/>
+      <limit effort="0.05371" lower="-0.0426" upper="1.6103" velocity="6.283"/>
       <origin rpy="0 0 0" xyz="0. 0. 0.0335"/>
       <parent link="right_hand_middle_1_link"/>
       <child link="right_hand_middle_2_link"/>
-      <dynamics damping="0.010638" friction="0.00616359"/>
+      <dynamics damping="0" friction="0.0001968"/>
     </joint>
 
 
@@ -754,9 +754,8 @@
       </collision>
       <inertial>
         <mass value="0.015"/>
-        <origin rpy="0 0 0" xyz="-0.00163 0. 0.00677"/>
-        <inertia ixx="0.00041537000" ixy="0.00000000000" ixz="0.00000109000" 
-        iyy="0.00028785000" iyz="0.00000000000" izz="0.00029216000"/>
+        <origin rpy="0 0 0" xyz="-0.00162989 1.77528e-08 -0.00677935"/>
+        <inertia ixx="1.09581e-06" ixy="-1.7035e-12" ixz="-2.77728e-09" iyy="7.59017e-07" iyz="-6.14868e-12" izz="7.71082e-07"/>
       </inertial>
       <visual>
         <geometry>
@@ -783,9 +782,8 @@
       </collision>
       <inertial>
         <mass value="0.00719"/>
-        <origin rpy="0 0 0" xyz="-0.00137 0.00000 0.00621"/>
-        <inertia ixx="0.00073654000" ixy="0.00000000000" ixz="-0.00002227000"
-        iyy="0.00020117000" iyz="0.00000000000" izz="0.00071277000"/>
+        <origin rpy="0 0 0" xyz="-0.00137 0 0.00621"/>
+        <inertia ixx="7.3654e-07" ixy="0" ixz="2.227e-08" iyy="2.0117e-07" iyz="0" izz="7.1277e-07"/>
       </inertial>
       <visual>
         <geometry>
@@ -797,13 +795,14 @@
       </visual>
     </link>
 
+    <!-- servo identified on the real hand (servo_right_tactile.json): kp=2.556 N m/rad, kv=0.007524 N m s/rad, armature=9.6e-05 kg m^2, delay=0.04082 s -->
     <joint name="right_hand_middle_3_joint" type="revolute">
       <axis xyz="0 1 0"/>
-      <limit effort="0.2" lower="0" upper="1.5708" velocity="6.283"/>
+      <limit effort="0.1039" lower="-0.5124" upper="1.5708" velocity="6.283"/>
       <origin rpy="0 0 0" xyz="0. 0. 0."/>
       <parent link="right_hand_middle_2_motor_link"/>
       <child link="right_hand_middle_3_link"/>
-      <dynamics damping="0.0226948" friction="0.0227036"/>
+      <dynamics damping="0" friction="0.01692"/>
     </joint>
 
 
@@ -815,9 +814,8 @@
       </collision>
       <inertial>
         <mass value="0.00719"/>
-        <origin rpy="0 0 0" xyz="0. 0.00000 0.00816"/>
-        <inertia ixx="0.00030378000" ixy="0.00000000000" ixz="0.00000000000"
-        iyy="0.00030378000" iyz="0.00000000000" izz="0.00027029000"/>
+        <origin rpy="0 0 0" xyz="0 0 0.00816"/>
+        <inertia ixx="3.0378e-07" ixy="0" ixz="0" iyy="3.0378e-07" iyz="0" izz="2.7029e-07"/>
       </inertial>
       <visual>
         <geometry>
@@ -930,8 +928,7 @@
       <inertial>
         <mass value="0.01904"/>
         <origin rpy="0 0 0" xyz="0.01338 0.00095 -0.00207"/>
-        <inertia ixx="0.00000121099" ixy="0.00000030359" ixz="-0.00000056482" 
-        iyy="0.00000548403" iyz="-0.00000003164" izz="0.00000507172"/>
+        <inertia ixx="1.11222e-06" ixy="-6.15726e-08" ixz="3.74767e-08" iyy="1.99382e-06" iyz="-5.80216e-09" izz="1.64591e-06"/>
       </inertial>
       <visual>
         <geometry>
@@ -958,9 +955,8 @@
       </collision>
       <inertial>
         <mass value="0.00473"/>
-        <origin rpy="0 0 0" xyz="-0.00353 0.00000 0.00948"/>
-        <inertia ixx="0.00000076951" ixy="0.00000000000" ixz="-0.00000009858" 
-        iyy="0.00000092515" iyz="0.00000000000" izz="0.00000062017"/>
+        <origin rpy="0 0 0" xyz="-0.00353 0 0.00948"/>
+        <inertia ixx="3.44423e-07" ixy="0" ixz="-5.97066e-08" iyy="4.41123e-07" iyz="0" izz="5.6123e-07"/>
       </inertial>
       <visual>
         <geometry>
@@ -972,13 +968,14 @@
       </visual>
     </link>
 
+    <!-- servo identified on the real hand (servo_right_tactile.json): kp=23.83 N m/rad, kv=0.6269 N m s/rad, armature=0.000138 kg m^2, delay=0.04287 s -->
     <joint name="right_hand_ring_0_joint" type="revolute">
       <axis xyz="1 0 0"/>
-      <limit effort="0.2" lower="-0.261799" upper="0.261799" velocity="6.283"/>
+      <limit effort="0.345" lower="-0.3731" upper="0.4203" velocity="6.283"/>
       <origin rpy="0. 0. 0." xyz="0.02325 0. 0.0047"/>
       <parent link="right_hand_ring_base_link"/>
       <child link="right_hand_ring_0_link"/>
-      <dynamics damping="0.0414019" friction="0.0523963"/>
+      <dynamics damping="0" friction="0.0001564"/>
     </joint>
 
 
@@ -990,9 +987,8 @@
       </collision>
       <inertial>
         <mass value="0.03549"/>
-        <origin rpy="0 0 0" xyz="-0.00166 0.00000 0.01675"/>
-        <inertia ixx="0.00001607025" ixy="0.00000000000" ixz="-0.00000098913"
-        iyy="0.00001510746" iyz="0.00000000000" izz="0.00000219008"/>
+        <origin rpy="0 0 0" xyz="-0.00166 0 0.01675"/>
+        <inertia ixx="6.11309e-06" ixy="0" ixz="2.33055e-09" iyy="5.0525e-06" iyz="0" izz="2.09228e-06"/>
       </inertial>
       <visual>
         <geometry>
@@ -1004,13 +1000,14 @@
       </visual>
     </link>
 
+    <!-- servo identified on the real hand (servo_right_tactile.json): kp=3.87 N m/rad, kv=0.005988 N m s/rad, armature=2.25e-05 kg m^2, delay=0.04287 s -->
     <joint name="right_hand_ring_1_joint" type="revolute">
       <axis xyz="0 1 0"/>
-      <limit effort="0.2" lower="0" upper="1.5708" velocity="6.283"/>
+      <limit effort="0.3343" lower="-0.0407" upper="1.5708" velocity="6.283"/>
       <origin rpy="0. 0. 0." xyz="0.002 0. 0.0195"/>
       <parent link="right_hand_ring_0_link"/>
       <child link="right_hand_ring_1_link"/>
-      <dynamics damping="0.00587541" friction="0.0150275"/>
+      <dynamics damping="0" friction="0.05248"/>
     </joint>
 
 
@@ -1022,9 +1019,8 @@
       </collision>
       <inertial>
         <mass value="0.00300"/>
-        <origin rpy="0 0 0" xyz="-0.00146 0.0 0.00659"/>
-        <inertia ixx="0.00200547000" ixy="0.00000000000" ixz="-0.00005438000" 
-        iyy="0.00050465000" iyz="0.00000000000" izz="0.00196277000"/>
+        <origin rpy="0 0 0" xyz="-0.001461 -7.341e-07 0.00659653"/>
+        <inertia ixx="3.28644e-07" ixy="-3.6147e-13" ixz="8.87075e-09" iyy="8.25715e-08" iyz="4.64622e-13" izz="3.21886e-07"/>
       </inertial>
       <visual>
         <geometry>
@@ -1036,13 +1032,14 @@
       </visual>
     </link>
 
+    <!-- servo identified on the real hand (servo_right_tactile.json): kp=3.23 N m/rad, kv=0.01928 N m s/rad, armature=9.636e-05 kg m^2, delay=0.04287 s -->
     <joint name="right_hand_ring_2_joint" type="revolute">
       <axis xyz="0 1 0"/>
-      <limit effort="0.2" lower="0" upper="1.5708" velocity="6.283"/>
+      <limit effort="0.5474" lower="0" upper="1.6199" velocity="6.283"/>
       <origin rpy="0 0 0" xyz="0. 0. 0.0335"/>
       <parent link="right_hand_ring_1_link"/>
       <child link="right_hand_ring_2_link"/>
-      <dynamics damping="0.010638" friction="0.00616359"/>
+      <dynamics damping="0" friction="1.295e-05"/>
     </joint>
 
 
@@ -1054,9 +1051,8 @@
       </collision>
       <inertial>
         <mass value="0.015"/>
-        <origin rpy="0 0 0" xyz="-0.00163 0. 0.00677"/>
-        <inertia ixx="0.00041537000" ixy="0.00000000000" ixz="0.00000109000" 
-        iyy="0.00028785000" iyz="0.00000000000" izz="0.00029216000"/>
+        <origin rpy="0 0 0" xyz="-0.00162989 1.77528e-08 -0.00677935"/>
+        <inertia ixx="1.09581e-06" ixy="-1.7035e-12" ixz="-2.77728e-09" iyy="7.59017e-07" iyz="-6.14868e-12" izz="7.71082e-07"/>
       </inertial>
       <visual>
         <geometry>
@@ -1083,9 +1079,8 @@
       </collision>
       <inertial>
         <mass value="0.00719"/>
-        <origin rpy="0 0 0" xyz="-0.00137 0.00000 0.00621"/>
-        <inertia ixx="0.00073654000" ixy="0.00000000000" ixz="-0.00002227000"
-        iyy="0.00020117000" iyz="0.00000000000" izz="0.00071277000"/>
+        <origin rpy="0 0 0" xyz="-0.00137 0 0.00621"/>
+        <inertia ixx="7.3654e-07" ixy="0" ixz="2.227e-08" iyy="2.0117e-07" iyz="0" izz="7.1277e-07"/>
       </inertial>
       <visual>
         <geometry>
@@ -1097,13 +1092,14 @@
       </visual>
     </link>
 
+    <!-- servo identified on the real hand (servo_right_tactile.json): kp=2.424 N m/rad, kv=0.003705 N m s/rad, armature=5.471e-05 kg m^2, delay=0.04287 s -->
     <joint name="right_hand_ring_3_joint" type="revolute">
       <axis xyz="0 1 0"/>
-      <limit effort="0.2" lower="0" upper="1.5708" velocity="6.283"/>
+      <limit effort="0.3455" lower="-0.6554" upper="1.5708" velocity="6.283"/>
       <origin rpy="0 0 0" xyz="0. 0. 0."/>
       <parent link="right_hand_ring_2_motor_link"/>
       <child link="right_hand_ring_3_link"/>
-      <dynamics damping="0.0226948" friction="0.0227036"/>
+      <dynamics damping="0" friction="0.02686"/>
     </joint>
 
 
@@ -1115,9 +1111,8 @@
       </collision>
       <inertial>
         <mass value="0.00719"/>
-        <origin rpy="0 0 0" xyz="0. 0.00000 0.00816"/>
-        <inertia ixx="0.00030378000" ixy="0.00000000000" ixz="0.00000000000"
-        iyy="0.00030378000" iyz="0.00000000000" izz="0.00027029000"/>
+        <origin rpy="0 0 0" xyz="0 0 0.00816"/>
+        <inertia ixx="3.0378e-07" ixy="0" ixz="0" iyy="3.0378e-07" iyz="0" izz="2.7029e-07"/>
       </inertial>
       <visual>
         <geometry>

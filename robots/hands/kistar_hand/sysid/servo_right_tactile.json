@@ -1,0 +1,442 @@
+{
+ "hand_format": "nmi",
+ "mjcf": "kistar_hand_right.xml",
+ "train_files": [
+  "exp_20261103_220309_wt9011_imu_eco30_60mm_jaesung_z_zaxis_cw.h5",
+  "exp_20261103_221050_wt9011_imu_eco30_60mm_jaesung.h5",
+  "exp_20261103_222521_wt9011_imu_eco30_60mm_jaesung.h5",
+  "exp_20261103_223119_wt9011_imu_eco30_60mm_jaesung.h5",
+  "exp_20261103_231850_wt9011_imu_eco30_60mm_jaesung.h5",
+  "exp_20261103_232510_wt9011_imu_eco30_60mm_jaesung.h5",
+  "exp_20261103_233445_wt9011_imu_eco30_60mm_jaesung.h5",
+  "exp_20261103_234652_wt9011_imu_eco30_60mm_jaesung.h5"
+ ],
+ "test_files": [
+  "exp_20261103_235747_wt9011_imu_eco30_60mm_jaesung.h5",
+  "exp_20261104_002714_wt9011_imu_eco30_60mm_jaesung.h5"
+ ],
+ "settings": {
+  "hand": "nmi",
+  "mjcf": "robots/hands/kistar_hand/kistar_hand_right.xml",
+  "seg_s": 4.0,
+  "min_s": 1.5,
+  "min_move_deg": 3.0,
+  "max_train": 24,
+  "trim": 0.2,
+  "workers": 24,
+  "maxiter": 40,
+  "popsize": 6,
+  "seed": 0,
+  "fingers": "0,1,2,3"
+ },
+ "joints": {
+  "right_hand_thumb_0_joint": {
+   "kp": 8.74652987523761,
+   "kv": 0.7987699189053327,
+   "armature": 0.003684441888122635,
+   "frictionloss": 2.681611758090105e-05,
+   "effort": 0.09145130502955195,
+   "damping": 0.0
+  },
+  "right_hand_thumb_1_joint": {
+   "kp": 2.556313463384432,
+   "kv": 0.006067753665488264,
+   "armature": 3.401364361673579e-06,
+   "frictionloss": 0.018039167028821575,
+   "effort": 0.0966744881470935,
+   "damping": 0.0
+  },
+  "right_hand_thumb_2_joint": {
+   "kp": 3.5757800447276358,
+   "kv": 0.003582724035045522,
+   "armature": 3.9333102483326226e-05,
+   "frictionloss": 0.010235171756521548,
+   "effort": 0.18339064686894688,
+   "damping": 0.0
+  },
+  "right_hand_thumb_3_joint": {
+   "kp": 0.5184856271051094,
+   "kv": 0.001505570079884587,
+   "armature": 2.008304148049855e-05,
+   "frictionloss": 0.002175716533024756,
+   "effort": 0.5117989969724924,
+   "damping": 0.0
+  },
+  "right_hand_index_0_joint": {
+   "kp": 2.706038492025563,
+   "kv": 0.0029747425142367598,
+   "armature": 1.1071284841798418e-06,
+   "frictionloss": 0.024559108884117293,
+   "effort": 0.18462871275094256,
+   "damping": 0.0
+  },
+  "right_hand_index_1_joint": {
+   "kp": 2.3285726602854,
+   "kv": 0.00894565473365908,
+   "armature": 1.205189695467872e-05,
+   "frictionloss": 0.024155405909653517,
+   "effort": 0.1261633004537387,
+   "damping": 0.0
+  },
+  "right_hand_index_2_joint": {
+   "kp": 11.419021316113868,
+   "kv": 0.02236348733166417,
+   "armature": 5.319574902029964e-06,
+   "frictionloss": 5.217552982637869e-05,
+   "effort": 0.5660191477719219,
+   "damping": 0.0
+  },
+  "right_hand_index_3_joint": {
+   "kp": 36.64386305264401,
+   "kv": 0.31346435526719385,
+   "armature": 0.00028333306347550256,
+   "frictionloss": 0.008799578419489352,
+   "effort": 0.4196041343369168,
+   "damping": 0.0
+  },
+  "right_hand_middle_0_joint": {
+   "kp": 6.1226916033321555,
+   "kv": 0.12814294893725278,
+   "armature": 1.0054861770945015e-05,
+   "frictionloss": 0.008763099257601877,
+   "effort": 0.5849573548655463,
+   "damping": 0.0
+  },
+  "right_hand_middle_1_joint": {
+   "kp": 74.44863395968859,
+   "kv": 1.1950794702794219,
+   "armature": 0.00011273673159071843,
+   "frictionloss": 0.002548942883434783,
+   "effort": 0.9619081294142885,
+   "damping": 0.0
+  },
+  "right_hand_middle_2_joint": {
+   "kp": 24.637548802427034,
+   "kv": 0.08025310980463839,
+   "armature": 3.0237874514194975e-05,
+   "frictionloss": 0.0001967861929090422,
+   "effort": 0.05371131097327244,
+   "damping": 0.0
+  },
+  "right_hand_middle_3_joint": {
+   "kp": 2.5562233055807595,
+   "kv": 0.007524186867779667,
+   "armature": 9.600272690038153e-05,
+   "frictionloss": 0.016916384870581735,
+   "effort": 0.10385450795135708,
+   "damping": 0.0
+  },
+  "right_hand_ring_0_joint": {
+   "kp": 23.82917999378864,
+   "kv": 0.6268519592752695,
+   "armature": 0.00013801014239894717,
+   "frictionloss": 0.00015638768678100665,
+   "effort": 0.3450350024159632,
+   "damping": 0.0
+  },
+  "right_hand_ring_1_joint": {
+   "kp": 3.8701849032499767,
+   "kv": 0.0059882610965859015,
+   "armature": 2.2503494909340673e-05,
+   "frictionloss": 0.0524780291333149,
+   "effort": 0.3342905067603049,
+   "damping": 0.0
+  },
+  "right_hand_ring_2_joint": {
+   "kp": 3.229786670468067,
+   "kv": 0.0192837768688811,
+   "armature": 9.635747813264688e-05,
+   "frictionloss": 1.2945712454950388e-05,
+   "effort": 0.5474447863508928,
+   "damping": 0.0
+  },
+  "right_hand_ring_3_joint": {
+   "kp": 2.4238619351683695,
+   "kv": 0.003704697327550958,
+   "armature": 5.4707145387086915e-05,
+   "frictionloss": 0.026860583446832616,
+   "effort": 0.3454893594475369,
+   "damping": 0.0
+  }
+ },
+ "delay_s": {
+  "thumb": 0.04616350838835004,
+  "index": 0.047256749045414714,
+  "middle": 0.04082010010224293,
+  "ring": 0.042870684309741
+ },
+ "fit": {
+  "thumb": {
+   "train_loss_rad": 0.013264399139652236,
+   "generations": 40,
+   "n_train": 10,
+   "train": {
+    "rms_deg": [
+     1.163,
+     0.735,
+     0.559,
+     0.445
+    ],
+    "rms_deg_delayed_command": [
+     1.65,
+     0.712,
+     0.568,
+     0.429
+    ],
+    "corr_force_vs_current": [
+     -0.046,
+     -0.737,
+     -0.584,
+     -0.664
+    ],
+    "n_segments": 10
+   },
+   "held_out": {
+    "rms_deg": [
+     1.407,
+     0.642,
+     0.533,
+     0.449
+    ],
+    "rms_deg_delayed_command": [
+     1.658,
+     0.637,
+     0.563,
+     0.478
+    ],
+    "corr_force_vs_current": [
+     0.054,
+     -0.714,
+     -0.595,
+     -0.676
+    ],
+    "n_segments": 11
+   },
+   "test": {
+    "rms_deg": [
+     1.785,
+     1.484,
+     0.59,
+     0.467
+    ],
+    "rms_deg_delayed_command": [
+     2.956,
+     1.463,
+     0.612,
+     0.45
+    ],
+    "corr_force_vs_current": [
+     0.168,
+     -0.744,
+     -0.774,
+     -0.783
+    ],
+    "n_segments": 1
+   }
+  },
+  "index": {
+   "train_loss_rad": 0.015094007115979375,
+   "generations": 40,
+   "n_train": 19,
+   "train": {
+    "rms_deg": [
+     0.67,
+     1.181,
+     0.897,
+     0.62
+    ],
+    "rms_deg_delayed_command": [
+     0.805,
+     1.193,
+     0.905,
+     0.673
+    ],
+    "corr_force_vs_current": [
+     -0.704,
+     -0.551,
+     0.075,
+     -0.314
+    ],
+    "n_segments": 19
+   },
+   "held_out": {
+    "rms_deg": [
+     0.654,
+     1.238,
+     0.826,
+     0.6
+    ],
+    "rms_deg_delayed_command": [
+     0.793,
+     1.266,
+     0.854,
+     0.642
+    ],
+    "corr_force_vs_current": [
+     -0.699,
+     -0.546,
+     0.05,
+     -0.295
+    ],
+    "n_segments": 153
+   },
+   "test": {
+    "rms_deg": [
+     0.694,
+     1.323,
+     0.788,
+     0.536
+    ],
+    "rms_deg_delayed_command": [
+     0.798,
+     1.387,
+     0.802,
+     0.583
+    ],
+    "corr_force_vs_current": [
+     -0.707,
+     -0.57,
+     0.06,
+     -0.301
+    ],
+    "n_segments": 91
+   }
+  },
+  "middle": {
+   "train_loss_rad": 0.01862611672672162,
+   "generations": 40,
+   "n_train": 19,
+   "train": {
+    "rms_deg": [
+     1.268,
+     1.497,
+     0.627,
+     0.693
+    ],
+    "rms_deg_delayed_command": [
+     1.649,
+     1.57,
+     0.766,
+     1.01
+    ],
+    "corr_force_vs_current": [
+     -0.407,
+     -0.185,
+     0.049,
+     -0.704
+    ],
+    "n_segments": 19
+   },
+   "held_out": {
+    "rms_deg": [
+     1.428,
+     1.427,
+     0.617,
+     0.753
+    ],
+    "rms_deg_delayed_command": [
+     1.617,
+     1.571,
+     0.722,
+     1.052
+    ],
+    "corr_force_vs_current": [
+     -0.358,
+     -0.165,
+     0.046,
+     -0.664
+    ],
+    "n_segments": 36
+   },
+   "test": {
+    "rms_deg": [
+     2.105,
+     1.693,
+     0.559,
+     0.819
+    ],
+    "rms_deg_delayed_command": [
+     2.429,
+     1.753,
+     0.737,
+     1.028
+    ],
+    "corr_force_vs_current": [
+     -0.233,
+     -0.182,
+     0.064,
+     -0.697
+    ],
+    "n_segments": 8
+   }
+  },
+  "ring": {
+   "train_loss_rad": 0.016498278473419937,
+   "generations": 40,
+   "n_train": 19,
+   "train": {
+    "rms_deg": [
+     1.682,
+     0.799,
+     0.532,
+     0.6
+    ],
+    "rms_deg_delayed_command": [
+     1.96,
+     1.185,
+     0.563,
+     0.791
+    ],
+    "corr_force_vs_current": [
+     -0.108,
+     -0.734,
+     0.055,
+     -0.879
+    ],
+    "n_segments": 19
+   },
+   "held_out": {
+    "rms_deg": [
+     1.727,
+     1.114,
+     0.595,
+     0.679
+    ],
+    "rms_deg_delayed_command": [
+     2.197,
+     1.364,
+     0.61,
+     0.829
+    ],
+    "corr_force_vs_current": [
+     -0.095,
+     -0.761,
+     0.06,
+     -0.885
+    ],
+    "n_segments": 79
+   },
+   "test": {
+    "rms_deg": [
+     2.212,
+     0.964,
+     0.565,
+     0.639
+    ],
+    "rms_deg_delayed_command": [
+     2.36,
+     1.334,
+     0.633,
+     0.998
+    ],
+    "corr_force_vs_current": [
+     -0.083,
+     -0.761,
+     0.062,
+     -0.886
+    ],
+    "n_segments": 43
+   }
+  }
+ }
+}

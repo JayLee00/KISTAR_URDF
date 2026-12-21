@@ -29,31 +29,31 @@
       <geom type="mesh" mesh="right_hand_base_link"/>
       <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.094118 0.094118 0.098039 1" mesh="right_hand_base_link"/>
       <body name="right_hand_thumb_base_link" pos="-0.0107 0.01224 0.03612" euler="-0.0873 0 0">
-        <inertial pos="0.01002 0.00044 0" mass="0.01904" fullinertia="1.07197e-06 3.44968e-06 3.15305e-06 8.151e-08 0 0"/>
+        <inertial pos="0.01002 0.00044 0" mass="0.01904" fullinertia="1.06828e-06 1.53806e-06 1.23774e-06 2.43355e-09 0 0"/>
         <geom type="mesh" mesh="right_hand_thumb_base_link"/>
         <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.094118 0.094118 0.098039 1" mesh="right_hand_thumb_base_link"/>
         <body name="right_hand_thumb_0_link" pos="0.0197 0.002 0" euler="0 0 0">
-          <joint name="right_hand_thumb_0_joint" pos="0 0 0" axis="0 0 -1" range="0 1.5708" actuatorfrcrange="-0.2 0.2" damping="0.0414019" frictionloss="0.0523963"/>
-          <inertial pos="-0.00714 0 0.02081" mass="0.02423" fullinertia="1.317338e-05 1.497641e-05 3.18767e-06 0 -3.86319e-06 0"/>
+          <joint name="right_hand_thumb_0_joint" pos="0 0 0" axis="0 0 -1" range="0 1.5708" actuatorfrcrange="-0.091451305 0.091451305" damping="0" frictionloss="2.6816118e-05" armature="0.0036844419"/>
+          <inertial pos="-0.00752901 0.0214321 5.00978e-10" mass="0.02423" fullinertia="2.49257e-06 1.87944e-06 3.08151e-06 2.1167e-07 -8.53405e-14 3.42209e-13"/>
           <geom type="mesh" mesh="right_hand_thumb_0_link"/>
           <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.784314 0.062745 0.180392 1" mesh="right_hand_thumb_0_link"/>
           <body name="right_hand_thumb_1_link" pos="0 0.036 0" euler="0 0 0">
-            <joint name="right_hand_thumb_1_joint" pos="0 0 0" axis="0 1 0" range="-1.5708 1.5708" actuatorfrcrange="-0.2 0.2" damping="0.00587541" frictionloss="0.0150275"/>
-            <inertial pos="0.00043 0 0.00345" mass="0.00191" fullinertia="2.3689e-07 7.651e-08 2.1019e-07 0 7.84e-09 0"/>
+            <joint name="right_hand_thumb_1_joint" pos="0 0 0" axis="0 1 0" range="-1.6697 1.5708" actuatorfrcrange="-0.096674488 0.096674488" damping="0" frictionloss="0.018039167" armature="3.4013644e-06"/>
+            <inertial pos="-0.00157942 0.00344079 -1.52699e-08" mass="0.00191" fullinertia="2.1398e-07 2.097e-07 5.32929e-08 -5.01647e-09 9.52771e-15 2.62107e-13"/>
             <geom type="mesh" mesh="right_hand_thumb_1_link"/>
             <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.784314 0.062745 0.180392 1" mesh="right_hand_thumb_1_link"/>
             <body name="right_hand_thumb_2_link" pos="0 0.0102 0" euler="0 0 0">
-              <joint name="right_hand_thumb_2_joint" pos="0 0 0" axis="0 0 -1" range="0 1.5708" actuatorfrcrange="-0.2 0.2" damping="0.010638" frictionloss="0.00616359"/>
-              <inertial pos="-0.00154 0.00021 0.01842" mass="0.01827" fullinertia="7.96138e-06 7.52132e-06 1.05696e-06 -1.114e-08 -5.3085e-07 1.719e-08"/>
+              <joint name="right_hand_thumb_2_joint" pos="0 0 0" axis="0 0 -1" range="0 1.5781" actuatorfrcrange="-0.18339065 0.18339065" damping="0" frictionloss="0.010235172" armature="3.9333102e-05"/>
+              <inertial pos="-0.00166406 0.0167509 -1.26058e-07" mass="0.01827" fullinertia="3.13791e-06 1.07556e-06 2.59207e-06 -2.383e-11 5.20091e-12 1.34245e-11"/>
               <geom type="mesh" mesh="right_hand_thumb_2_link"/>
               <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.094118 0.094118 0.098039 1" mesh="right_hand_thumb_2_link"/>
               <body name="right_hand_thumb_3_link" pos="0 0.0335 0" euler="0 0 0">
-                <joint name="right_hand_thumb_3_joint" pos="0 0 0" axis="0 0 -1" range="0 1.5708" actuatorfrcrange="-0.2 0.2" damping="0.0226948" frictionloss="0.0227036"/>
-                <inertial pos="-0.0019 0 0.01626" mass="0.00719" fullinertia="0.00073654 0.00020117 0.00071277 0 -2.227e-05 0"/>
+                <joint name="right_hand_thumb_3_joint" pos="0 0 0" axis="0 0 -1" range="0 1.5708" actuatorfrcrange="-0.511799 0.511799" damping="0" frictionloss="0.0021757165" armature="2.0083041e-05"/>
+                <inertial pos="-0.00137658 0.00621995 -7.55604e-08" mass="0.00719" fullinertia="7.35604e-07 7.12329e-07 2.00497e-07 2.21297e-08 -2.31522e-12 -1.35022e-12"/>
                 <geom type="mesh" mesh="right_hand_thumb_3_link"/>
                 <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.784314 0.062745 0.180392 1" mesh="right_hand_thumb_3_link"/>
                 <body name="right_hand_thumb_3_tip_link" pos="0 0 0" euler="0 0 0">
-                  <inertial pos="0 0 0.00816" mass="0.00719" fullinertia="0.00030378 0.00030378 0.00027029 0 0 0"/>
+                  <inertial pos="-0.002 0.0181484 6.93843e-07" mass="0.00719" fullinertia="3.0272e-07 2.68967e-07 3.02818e-07 -2.38667e-13 -3.26536e-13 1.39389e-11"/>
                   <geom type="mesh" mesh="right_hand_thumb_3_tip_link"/>
                   <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.980392 0.976471 0.964706 1" mesh="right_hand_thumb_3_tip_link"/>
                 </body>
@@ -71,35 +71,35 @@
         </body>
       </body>
       <body name="right_hand_index_base_link" pos="-0.0107 0.02883 0.06375" euler="-0.0873 0 0">
-        <inertial pos="0.01338 0.00095 -0.00207" mass="0.01904" fullinertia="1.21099e-06 5.48403e-06 5.07172e-06 3.0359e-07 -5.6482e-07 -3.164e-08"/>
+        <inertial pos="0.01338 0.00095 -0.00207" mass="0.01904" fullinertia="1.11222e-06 1.99382e-06 1.64591e-06 -6.15726e-08 3.74767e-08 -5.80216e-09"/>
         <geom type="mesh" mesh="right_hand_finger_base_link"/>
         <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.094118 0.094118 0.098039 1" mesh="right_hand_finger_base_link"/>
         <body name="right_hand_index_0_link" pos="0.02325 0 0.0047" euler="0 0 0">
-          <joint name="right_hand_index_0_joint" pos="0 0 0" axis="1 0 0" range="-0.261799 0.261799" actuatorfrcrange="-0.2 0.2" damping="0.0414019" frictionloss="0.0523963"/>
-          <inertial pos="-0.00353 0 0.00948" mass="0.00473" fullinertia="7.6951e-07 9.2515e-07 6.2017e-07 0 -9.858e-08 0"/>
+          <joint name="right_hand_index_0_joint" pos="0 0 0" axis="1 0 0" range="-0.423 0.3313" actuatorfrcrange="-0.18462871 0.18462871" damping="0" frictionloss="0.024559109" armature="1.1071285e-06"/>
+          <inertial pos="-0.00353 0 0.00948" mass="0.00473" fullinertia="3.44423e-07 4.41123e-07 5.6123e-07 0 -5.97066e-08 0"/>
           <geom type="mesh" mesh="right_hand_finger_0_link"/>
           <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.784314 0.062745 0.180392 1" mesh="right_hand_finger_0_link"/>
           <body name="right_hand_index_1_link" pos="0.002 0 0.0195" euler="0 0 0">
-            <joint name="right_hand_index_1_joint" pos="0 0 0" axis="0 1 0" range="0 1.5708" actuatorfrcrange="-0.2 0.2" damping="0.00587541" frictionloss="0.0150275"/>
-            <inertial pos="-0.00166 0 0.01675" mass="0.03549" fullinertia="1.607025e-05 1.510746e-05 2.19008e-06 0 -9.8913e-07 0"/>
+            <joint name="right_hand_index_1_joint" pos="0 0 0" axis="0 1 0" range="-0.0706 1.5708" actuatorfrcrange="-0.1261633 0.1261633" damping="0" frictionloss="0.024155406" armature="1.2051897e-05"/>
+            <inertial pos="-0.00166 0 0.01675" mass="0.03549" fullinertia="6.11309e-06 5.0525e-06 2.09228e-06 0 2.33055e-09 0"/>
             <geom type="mesh" mesh="right_hand_finger_1_link"/>
             <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.094118 0.094118 0.098039 1" mesh="right_hand_finger_1_link"/>
             <body name="right_hand_index_2_link" pos="0 0 0.0335" euler="0 0 0">
-              <joint name="right_hand_index_2_joint" pos="0 0 0" axis="0 1 0" range="0 1.5708" actuatorfrcrange="-0.2 0.2" damping="0.010638" frictionloss="0.00616359"/>
-              <inertial pos="-0.00146 0 0.00659" mass="0.003" fullinertia="0.00200547 0.00050465 0.00196277 0 -5.438e-05 0"/>
+              <joint name="right_hand_index_2_joint" pos="0 0 0" axis="0 1 0" range="-0.0529 1.6138" actuatorfrcrange="-0.56601915 0.56601915" damping="0" frictionloss="5.217553e-05" armature="5.3195749e-06"/>
+              <inertial pos="-0.001461 -7.341e-07 0.00659653" mass="0.003" fullinertia="3.28644e-07 8.25715e-08 3.21886e-07 -3.6147e-13 8.87075e-09 4.64622e-13"/>
               <geom type="mesh" mesh="right_hand_finger_2_link"/>
               <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.784314 0.062745 0.180392 1" mesh="right_hand_finger_2_link"/>
               <body name="right_hand_index_2_motor_link" pos="0 0 0.0267" euler="0 0 0">
-                <inertial pos="-0.00163 0 0.00677" mass="0.015" fullinertia="0.00041537 0.00028785 0.00029216 0 1.09e-06 0"/>
+                <inertial pos="-0.00162989 1.77528e-08 -0.00677935" mass="0.015" fullinertia="1.09581e-06 7.59017e-07 7.71082e-07 -1.7035e-12 -2.77728e-09 -6.14868e-12"/>
                 <geom type="mesh" mesh="right_hand_finger_2_motor_link"/>
                 <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.094118 0.094118 0.098039 1" mesh="right_hand_finger_2_motor_link"/>
                 <body name="right_hand_index_3_link" pos="0 0 0" euler="0 0 0">
-                  <joint name="right_hand_index_3_joint" pos="0 0 0" axis="0 1 0" range="0 1.5708" actuatorfrcrange="-0.2 0.2" damping="0.0226948" frictionloss="0.0227036"/>
-                  <inertial pos="-0.00137 0 0.00621" mass="0.00719" fullinertia="0.00073654 0.00020117 0.00071277 0 -2.227e-05 0"/>
+                  <joint name="right_hand_index_3_joint" pos="0 0 0" axis="0 1 0" range="-0.7524 1.5708" actuatorfrcrange="-0.41960413 0.41960413" damping="0" frictionloss="0.0087995784" armature="0.00028333306"/>
+                  <inertial pos="-0.00137 0 0.00621" mass="0.00719" fullinertia="7.3654e-07 2.0117e-07 7.1277e-07 0 2.227e-08 0"/>
                   <geom type="mesh" mesh="right_hand_finger_3_link"/>
                   <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.784314 0.062745 0.180392 1" mesh="right_hand_finger_3_link"/>
                   <body name="right_hand_index_3_tip_link" pos="-0.002 0 0.01" euler="0 0 0">
-                    <inertial pos="0 0 0.00816" mass="0.00719" fullinertia="0.00030378 0.00030378 0.00027029 0 0 0"/>
+                    <inertial pos="0 0 0.00816" mass="0.00719" fullinertia="3.0378e-07 3.0378e-07 2.7029e-07 0 0 0"/>
                     <geom type="mesh" mesh="right_hand_finger_3_tip_link"/>
                     <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.980392 0.976471 0.964706 1" mesh="right_hand_finger_3_tip_link"/>
                   </body>
@@ -122,35 +122,35 @@
         </body>
       </body>
       <body name="right_hand_middle_base_link" pos="-0.0107 0 0.065" euler="0 0 0">
-        <inertial pos="0.01338 0.00095 -0.00207" mass="0.01904" fullinertia="1.21099e-06 5.48403e-06 5.07172e-06 3.0359e-07 -5.6482e-07 -3.164e-08"/>
+        <inertial pos="0.01338 0.00095 -0.00207" mass="0.01904" fullinertia="1.11222e-06 1.99382e-06 1.64591e-06 -6.15726e-08 3.74767e-08 -5.80216e-09"/>
         <geom type="mesh" mesh="right_hand_finger_base_link"/>
         <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.094118 0.094118 0.098039 1" mesh="right_hand_finger_base_link"/>
         <body name="right_hand_middle_0_link" pos="0.02325 0 0.0047" euler="0 0 0">
-          <joint name="right_hand_middle_0_joint" pos="0 0 0" axis="1 0 0" range="-0.261799 0.261799" actuatorfrcrange="-0.2 0.2" damping="0.0414019" frictionloss="0.0523963"/>
-          <inertial pos="-0.00353 0 0.00948" mass="0.00473" fullinertia="7.6951e-07 9.2515e-07 6.2017e-07 0 -9.858e-08 0"/>
+          <joint name="right_hand_middle_0_joint" pos="0 0 0" axis="1 0 0" range="-0.339 0.4587" actuatorfrcrange="-0.58495735 0.58495735" damping="0" frictionloss="0.0087630993" armature="1.0054862e-05"/>
+          <inertial pos="-0.00353 0 0.00948" mass="0.00473" fullinertia="3.44423e-07 4.41123e-07 5.6123e-07 0 -5.97066e-08 0"/>
           <geom type="mesh" mesh="right_hand_finger_0_link"/>
           <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.784314 0.062745 0.180392 1" mesh="right_hand_finger_0_link"/>
           <body name="right_hand_middle_1_link" pos="0.002 0 0.0195" euler="0 0 0">
-            <joint name="right_hand_middle_1_joint" pos="0 0 0" axis="0 1 0" range="0 1.5708" actuatorfrcrange="-0.2 0.2" damping="0.00587541" frictionloss="0.0150275"/>
-            <inertial pos="-0.00166 0 0.01675" mass="0.03549" fullinertia="1.607025e-05 1.510746e-05 2.19008e-06 0 -9.8913e-07 0"/>
+            <joint name="right_hand_middle_1_joint" pos="0 0 0" axis="0 1 0" range="-0.1829 1.5708" actuatorfrcrange="-0.96190813 0.96190813" damping="0" frictionloss="0.0025489429" armature="0.00011273673"/>
+            <inertial pos="-0.00166 0 0.01675" mass="0.03549" fullinertia="6.11309e-06 5.0525e-06 2.09228e-06 0 2.33055e-09 0"/>
             <geom type="mesh" mesh="right_hand_finger_1_link"/>
             <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.094118 0.094118 0.098039 1" mesh="right_hand_finger_1_link"/>
             <body name="right_hand_middle_2_link" pos="0 0 0.0335" euler="0 0 0">
-              <joint name="right_hand_middle_2_joint" pos="0 0 0" axis="0 1 0" range="0 1.5708" actuatorfrcrange="-0.2 0.2" damping="0.010638" frictionloss="0.00616359"/>
-              <inertial pos="-0.00146 0 0.00659" mass="0.003" fullinertia="0.00200547 0.00050465 0.00196277 0 -5.438e-05 0"/>
+              <joint name="right_hand_middle_2_joint" pos="0 0 0" axis="0 1 0" range="-0.0426 1.6103" actuatorfrcrange="-0.053711311 0.053711311" damping="0" frictionloss="0.00019678619" armature="3.0237875e-05"/>
+              <inertial pos="-0.001461 -7.341e-07 0.00659653" mass="0.003" fullinertia="3.28644e-07 8.25715e-08 3.21886e-07 -3.6147e-13 8.87075e-09 4.64622e-13"/>
               <geom type="mesh" mesh="right_hand_finger_2_link"/>
               <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.784314 0.062745 0.180392 1" mesh="right_hand_finger_2_link"/>
               <body name="right_hand_middle_2_motor_link" pos="0 0 0.0267" euler="0 0 0">
-                <inertial pos="-0.00163 0 0.00677" mass="0.015" fullinertia="0.00041537 0.00028785 0.00029216 0 1.09e-06 0"/>
+                <inertial pos="-0.00162989 1.77528e-08 -0.00677935" mass="0.015" fullinertia="1.09581e-06 7.59017e-07 7.71082e-07 -1.7035e-12 -2.77728e-09 -6.14868e-12"/>
                 <geom type="mesh" mesh="right_hand_finger_2_motor_link"/>
                 <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.094118 0.094118 0.098039 1" mesh="right_hand_finger_2_motor_link"/>
                 <body name="right_hand_middle_3_link" pos="0 0 0" euler="0 0 0">
-                  <joint name="right_hand_middle_3_joint" pos="0 0 0" axis="0 1 0" range="0 1.5708" actuatorfrcrange="-0.2 0.2" damping="0.0226948" frictionloss="0.0227036"/>
-                  <inertial pos="-0.00137 0 0.00621" mass="0.00719" fullinertia="0.00073654 0.00020117 0.00071277 0 -2.227e-05 0"/>
+                  <joint name="right_hand_middle_3_joint" pos="0 0 0" axis="0 1 0" range="-0.5124 1.5708" actuatorfrcrange="-0.10385451 0.10385451" damping="0" frictionloss="0.016916385" armature="9.6002727e-05"/>
+                  <inertial pos="-0.00137 0 0.00621" mass="0.00719" fullinertia="7.3654e-07 2.0117e-07 7.1277e-07 0 2.227e-08 0"/>
                   <geom type="mesh" mesh="right_hand_finger_3_link"/>
                   <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.784314 0.062745 0.180392 1" mesh="right_hand_finger_3_link"/>
                   <body name="right_hand_middle_3_tip_link" pos="-0.002 0 0.01" euler="0 0 0">
-                    <inertial pos="0 0 0.00816" mass="0.00719" fullinertia="0.00030378 0.00030378 0.00027029 0 0 0"/>
+                    <inertial pos="0 0 0.00816" mass="0.00719" fullinertia="3.0378e-07 3.0378e-07 2.7029e-07 0 0 0"/>
                     <geom type="mesh" mesh="right_hand_finger_3_tip_link"/>
                     <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.980392 0.976471 0.964706 1" mesh="right_hand_finger_3_tip_link"/>
                   </body>
@@ -173,35 +173,35 @@
         </body>
       </body>
       <body name="right_hand_ring_base_link" pos="-0.0107 -0.02883 0.06375" euler="0.0873 0 0">
-        <inertial pos="0.01338 0.00095 -0.00207" mass="0.01904" fullinertia="1.21099e-06 5.48403e-06 5.07172e-06 3.0359e-07 -5.6482e-07 -3.164e-08"/>
+        <inertial pos="0.01338 0.00095 -0.00207" mass="0.01904" fullinertia="1.11222e-06 1.99382e-06 1.64591e-06 -6.15726e-08 3.74767e-08 -5.80216e-09"/>
         <geom type="mesh" mesh="right_hand_finger_base_link"/>
         <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.094118 0.094118 0.098039 1" mesh="right_hand_finger_base_link"/>
         <body name="right_hand_ring_0_link" pos="0.02325 0 0.0047" euler="0 0 0">
-          <joint name="right_hand_ring_0_joint" pos="0 0 0" axis="1 0 0" range="-0.261799 0.261799" actuatorfrcrange="-0.2 0.2" damping="0.0414019" frictionloss="0.0523963"/>
-          <inertial pos="-0.00353 0 0.00948" mass="0.00473" fullinertia="7.6951e-07 9.2515e-07 6.2017e-07 0 -9.858e-08 0"/>
+          <joint name="right_hand_ring_0_joint" pos="0 0 0" axis="1 0 0" range="-0.3731 0.4203" actuatorfrcrange="-0.345035 0.345035" damping="0" frictionloss="0.00015638769" armature="0.00013801014"/>
+          <inertial pos="-0.00353 0 0.00948" mass="0.00473" fullinertia="3.44423e-07 4.41123e-07 5.6123e-07 0 -5.97066e-08 0"/>
           <geom type="mesh" mesh="right_hand_finger_0_link"/>
           <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.784314 0.062745 0.180392 1" mesh="right_hand_finger_0_link"/>
           <body name="right_hand_ring_1_link" pos="0.002 0 0.0195" euler="0 0 0">
-            <joint name="right_hand_ring_1_joint" pos="0 0 0" axis="0 1 0" range="0 1.5708" actuatorfrcrange="-0.2 0.2" damping="0.00587541" frictionloss="0.0150275"/>
-            <inertial pos="-0.00166 0 0.01675" mass="0.03549" fullinertia="1.607025e-05 1.510746e-05 2.19008e-06 0 -9.8913e-07 0"/>
+            <joint name="right_hand_ring_1_joint" pos="0 0 0" axis="0 1 0" range="-0.0407 1.5708" actuatorfrcrange="-0.33429051 0.33429051" damping="0" frictionloss="0.052478029" armature="2.2503495e-05"/>
+            <inertial pos="-0.00166 0 0.01675" mass="0.03549" fullinertia="6.11309e-06 5.0525e-06 2.09228e-06 0 2.33055e-09 0"/>
             <geom type="mesh" mesh="right_hand_finger_1_link"/>
             <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.094118 0.094118 0.098039 1" mesh="right_hand_finger_1_link"/>
             <body name="right_hand_ring_2_link" pos="0 0 0.0335" euler="0 0 0">
-              <joint name="right_hand_ring_2_joint" pos="0 0 0" axis="0 1 0" range="0 1.5708" actuatorfrcrange="-0.2 0.2" damping="0.010638" frictionloss="0.00616359"/>
-              <inertial pos="-0.00146 0 0.00659" mass="0.003" fullinertia="0.00200547 0.00050465 0.00196277 0 -5.438e-05 0"/>
+              <joint name="right_hand_ring_2_joint" pos="0 0 0" axis="0 1 0" range="0 1.6199" actuatorfrcrange="-0.54744479 0.54744479" damping="0" frictionloss="1.2945712e-05" armature="9.6357478e-05"/>
+              <inertial pos="-0.001461 -7.341e-07 0.00659653" mass="0.003" fullinertia="3.28644e-07 8.25715e-08 3.21886e-07 -3.6147e-13 8.87075e-09 4.64622e-13"/>
               <geom type="mesh" mesh="right_hand_finger_2_link"/>
               <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.784314 0.062745 0.180392 1" mesh="right_hand_finger_2_link"/>
               <body name="right_hand_ring_2_motor_link" pos="0 0 0.0267" euler="0 0 0">
-                <inertial pos="-0.00163 0 0.00677" mass="0.015" fullinertia="0.00041537 0.00028785 0.00029216 0 1.09e-06 0"/>
+                <inertial pos="-0.00162989 1.77528e-08 -0.00677935" mass="0.015" fullinertia="1.09581e-06 7.59017e-07 7.71082e-07 -1.7035e-12 -2.77728e-09 -6.14868e-12"/>
                 <geom type="mesh" mesh="right_hand_finger_2_motor_link"/>
                 <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.094118 0.094118 0.098039 1" mesh="right_hand_finger_2_motor_link"/>
                 <body name="right_hand_ring_3_link" pos="0 0 0" euler="0 0 0">
-                  <joint name="right_hand_ring_3_joint" pos="0 0 0" axis="0 1 0" range="0 1.5708" actuatorfrcrange="-0.2 0.2" damping="0.0226948" frictionloss="0.0227036"/>
-                  <inertial pos="-0.00137 0 0.00621" mass="0.00719" fullinertia="0.00073654 0.00020117 0.00071277 0 -2.227e-05 0"/>
+                  <joint name="right_hand_ring_3_joint" pos="0 0 0" axis="0 1 0" range="-0.6554 1.5708" actuatorfrcrange="-0.34548936 0.34548936" damping="0" frictionloss="0.026860583" armature="5.4707145e-05"/>
+                  <inertial pos="-0.00137 0 0.00621" mass="0.00719" fullinertia="7.3654e-07 2.0117e-07 7.1277e-07 0 2.227e-08 0"/>
                   <geom type="mesh" mesh="right_hand_finger_3_link"/>
                   <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.784314 0.062745 0.180392 1" mesh="right_hand_finger_3_link"/>
                   <body name="right_hand_ring_3_tip_link" pos="-0.002 0 0.01" euler="0 0 0">
-                    <inertial pos="0 0 0.00816" mass="0.00719" fullinertia="0.00030378 0.00030378 0.00027029 0 0 0"/>
+                    <inertial pos="0 0 0.00816" mass="0.00719" fullinertia="3.0378e-07 3.0378e-07 2.7029e-07 0 0 0"/>
                     <geom type="mesh" mesh="right_hand_finger_3_tip_link"/>
                     <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.980392 0.976471 0.964706 1" mesh="right_hand_finger_3_tip_link"/>
                   </body>
@@ -231,21 +231,21 @@
   </default>
 
   <actuator>
-    <position name="right_hand_thumb_0_act" joint="right_hand_thumb_0_joint" ctrlrange="0. 1.5708"/>
-    <position name="right_hand_thumb_1_act" joint="right_hand_thumb_1_joint" ctrlrange="-1.5708 1.5708"/>
-    <position name="right_hand_thumb_2_act" joint="right_hand_thumb_2_joint" ctrlrange="0 1.5708"/>
-    <position name="right_hand_thumb_3_act" joint="right_hand_thumb_3_joint" ctrlrange="0 1.5708"/>
-    <position name="right_hand_index_0_act" joint="right_hand_index_0_joint" ctrlrange="-0.261799 0.261799"/>
-    <position name="right_hand_index_1_act" joint="right_hand_index_1_joint" ctrlrange="0 1.5708"/>
-    <position name="right_hand_index_2_act" joint="right_hand_index_2_joint" ctrlrange="0 1.5708"/>
-    <position name="right_hand_index_3_act" joint="right_hand_index_3_joint" ctrlrange="0 1.5708"/>
-    <position name="right_hand_middle_0_act" joint="right_hand_middle_0_joint" ctrlrange="-0.261799 0.261799"/>
-    <position name="right_hand_middle_1_act" joint="right_hand_middle_1_joint" ctrlrange="0 1.5708"/>
-    <position name="right_hand_middle_2_act" joint="right_hand_middle_2_joint" ctrlrange="0 1.5708"/>
-    <position name="right_hand_middle_3_act" joint="right_hand_middle_3_joint" ctrlrange="0 1.5708"/>
-    <position name="right_hand_ring_0_act" joint="right_hand_ring_0_joint" ctrlrange="-0.261799 0.261799"/>
-    <position name="right_hand_ring_1_act" joint="right_hand_ring_1_joint" ctrlrange="0 1.5708"/>
-    <position name="right_hand_ring_2_act" joint="right_hand_ring_2_joint" ctrlrange="0 1.5708"/>
-    <position name="right_hand_ring_3_act" joint="right_hand_ring_3_joint" ctrlrange="0 1.5708"/>
+    <position name="right_hand_thumb_0_act" joint="right_hand_thumb_0_joint" ctrlrange="0. 1.5708" kp="8.7465299" kv="0.79876992" forcerange="-0.091451305 0.091451305"/>
+    <position name="right_hand_thumb_1_act" joint="right_hand_thumb_1_joint" ctrlrange="-1.6697 1.5708" kp="2.5563135" kv="0.0060677537" forcerange="-0.096674488 0.096674488"/>
+    <position name="right_hand_thumb_2_act" joint="right_hand_thumb_2_joint" ctrlrange="0 1.5781" kp="3.57578" kv="0.003582724" forcerange="-0.18339065 0.18339065"/>
+    <position name="right_hand_thumb_3_act" joint="right_hand_thumb_3_joint" ctrlrange="0 1.5708" kp="0.51848563" kv="0.0015055701" forcerange="-0.511799 0.511799"/>
+    <position name="right_hand_index_0_act" joint="right_hand_index_0_joint" ctrlrange="-0.4230 0.3313" kp="2.7060385" kv="0.0029747425" forcerange="-0.18462871 0.18462871"/>
+    <position name="right_hand_index_1_act" joint="right_hand_index_1_joint" ctrlrange="-0.0706 1.5708" kp="2.3285727" kv="0.0089456547" forcerange="-0.1261633 0.1261633"/>
+    <position name="right_hand_index_2_act" joint="right_hand_index_2_joint" ctrlrange="-0.0529 1.6138" kp="11.419021" kv="0.022363487" forcerange="-0.56601915 0.56601915"/>
+    <position name="right_hand_index_3_act" joint="right_hand_index_3_joint" ctrlrange="-0.7524 1.5708" kp="36.643863" kv="0.31346436" forcerange="-0.41960413 0.41960413"/>
+    <position name="right_hand_middle_0_act" joint="right_hand_middle_0_joint" ctrlrange="-0.3390 0.4587" kp="6.1226916" kv="0.12814295" forcerange="-0.58495735 0.58495735"/>
+    <position name="right_hand_middle_1_act" joint="right_hand_middle_1_joint" ctrlrange="-0.1829 1.5708" kp="74.448634" kv="1.1950795" forcerange="-0.96190813 0.96190813"/>
+    <position name="right_hand_middle_2_act" joint="right_hand_middle_2_joint" ctrlrange="-0.0426 1.6103" kp="24.637549" kv="0.08025311" forcerange="-0.053711311 0.053711311"/>
+    <position name="right_hand_middle_3_act" joint="right_hand_middle_3_joint" ctrlrange="-0.5124 1.5708" kp="2.5562233" kv="0.0075241869" forcerange="-0.10385451 0.10385451"/>
+    <position name="right_hand_ring_0_act" joint="right_hand_ring_0_joint" ctrlrange="-0.3731 0.4203" kp="23.82918" kv="0.62685196" forcerange="-0.345035 0.345035"/>
+    <position name="right_hand_ring_1_act" joint="right_hand_ring_1_joint" ctrlrange="-0.0407 1.5708" kp="3.8701849" kv="0.0059882611" forcerange="-0.33429051 0.33429051"/>
+    <position name="right_hand_ring_2_act" joint="right_hand_ring_2_joint" ctrlrange="0 1.6199" kp="3.2297867" kv="0.019283777" forcerange="-0.54744479 0.54744479"/>
+    <position name="right_hand_ring_3_act" joint="right_hand_ring_3_joint" ctrlrange="-0.6554 1.5708" kp="2.4238619" kv="0.0037046973" forcerange="-0.34548936 0.34548936"/>
   </actuator>
 </mujoco>

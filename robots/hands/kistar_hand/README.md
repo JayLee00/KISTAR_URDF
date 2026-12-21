@@ -8,7 +8,7 @@
 | Author           | Jaesung Lee                                                 |
 | Affiliation      | Korea Institute of Science and Technology                   |
 | License          | BSD-3-Clause                                                |
-| Last update      | 2026-06-01                                                  |
+| Last update      | 2026-12-21                                                  |
 | Right URDF       | [`kistar_hand_right.urdf`](kistar_hand_right.urdf)          |
 | Left URDF        | [`kistar_hand_left.urdf`](kistar_hand_left.urdf)            |
 | Right MJCF       | [`kistar_hand_right.xml`](kistar_hand_right.xml)            |
@@ -17,6 +17,8 @@
 | Left URDF (Franka bracket)  | [`kistar_hand_left_with_franka_bracket.urdf`](kistar_hand_left_with_franka_bracket.urdf)   |
 | Right MJCF (Franka bracket) | [`kistar_hand_right_with_franka_bracket.xml`](kistar_hand_right_with_franka_bracket.xml)   |
 | Left MJCF (Franka bracket)  | [`kistar_hand_left_with_franka_bracket.xml`](kistar_hand_left_with_franka_bracket.xml)     |
+| Right URDF / MJCF (Paxini fingertips) | [`kistar_hand_right_paxini.urdf`](kistar_hand_right_paxini.urdf) · [`.xml`](kistar_hand_right_paxini.xml) (+ `_with_franka_bracket`) |
+| Real-hand dynamics | [`SYSID.md`](SYSID.md) · identified values in [`sysid/`](sysid/) |
 | Mesh format      | binary STL (`01_kistar_hand_stl/`)                          |
 
 ---
@@ -50,7 +52,7 @@ kistar_hand/
 | Joints / hand     | 16 hinge                                                             |
 | Actuators / hand  | 16 position actuators (all revolute joints independent)            |
 | Mimic / Coupling  | none                                                                 |
-| PD gains (MJCF)   | `kp=30`, `kv=0.7`, force range ± 100 N·m                             |
+| PD gains (MJCF)   | right hand: identified on the real hand, per joint ([`SYSID.md`](SYSID.md)); left hand: preview `kp=30`, `kv=0.7`, ± 100 N·m |
 | Contact           | disabled (kinematic preview by default)                              |
 
 ---
