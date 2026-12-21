@@ -23,6 +23,10 @@
 
 ---
 
+## Which file?
+
+Right hand with silicone / 60-taxel / 1-DoF tactile tips → `kistar_hand_right.*`; right hand with Paxini tips → `kistar_hand_right_paxini.*`; left hand → `kistar_hand_left.*` (placeholder gains). Add `_with_franka_bracket` when the hand is mounted on a Franka arm. Comparison table: [top-level README](../../../README.md#which-kistar-hand-file-should-i-use).
+
 ## Files
 
 ```
@@ -35,6 +39,11 @@ kistar_hand/
 ├── kistar_hand_left_with_franka_bracket.urdf    # left URDF + Franka mount bracket
 ├── kistar_hand_right_with_franka_bracket.xml    # MuJoCo MJCF (Franka bracket variant)
 ├── kistar_hand_left_with_franka_bracket.xml
+├── kistar_hand_right_paxini.urdf / .xml         # right hand with Paxini PX6AX fingertips
+├── kistar_hand_right_paxini_with_franka_bracket.urdf / .xml
+├── SYSID.md                       # real-hand servo / friction identification
+├── INERTIA.md                     # link inertia table
+├── sysid/                         # identified values (JSON)
 ├── README.md
 └── 01_kistar_hand_stl/            # all binary STL meshes (left + right + shared)
     ├── franka_bracket_round_link.STL

@@ -44,6 +44,32 @@ each robot lives under `robots/hands/<model_name>/` together with its meshes.
 
 ---
 
+## Which KISTAR Hand file should I use?
+
+There are **three KISTAR Hand models**. They share the same CAD, meshes, masses and (repaired) link inertia;
+they differ in the fingertip and in whether the joint dynamics were identified on a real hand.
+
+| | **1. Right hand — silicone / tactile tips** | **2. Right hand — Paxini tips** | **3. Left hand** |
+|---|---|---|---|
+| Files (`robots/hands/kistar_hand/`) | `kistar_hand_right.urdf / .xml` | `kistar_hand_right_paxini.urdf / .xml` | `kistar_hand_left.urdf / .xml` |
+| Use it for | the hand with the silicone, 60-taxel or 1-DoF tactile fingertip (same tip shape, one file for all three) | the hand with Paxini PX6AX fingertip sensors | the left hand |
+| Fingertip geometry | original KISTAR tip | Paxini PX6AX cap on all 4 fingertips | original KISTAR tip |
+| Joint gains / friction | **identified on the real hand** (NMI ball-rotation recordings), per joint; kp 0.5–74 N·m/rad | **identified on the real hand** (RSS free-space recordings), per joint; kp 0.3–22 N·m/rad | placeholder `kp=30`, `kv=0.7`, ±100 N·m (no real-hand recordings) |
+| Command delay (apply yourself) | 41–47 ms per finger | 33–48 ms per finger | — |
+| Joint limits | widened to the measured real-hand range | widened to the measured real-hand range | CAD limits |
+| Identified values | [`sysid/servo_right_tactile.json`](robots/hands/kistar_hand/sysid/servo_right_tactile.json) | [`sysid/servo_right_paxini.json`](robots/hands/kistar_hand/sysid/servo_right_paxini.json) | — |
+
+Each one also comes as **`*_with_franka_bracket.urdf / .xml`**: the same hand on the Franka mounting bracket
+(for mounting on a Franka arm; adds 199 g of bracket). Use the plain file for a hand-only simulation.
+
+* MuJoCo → use the `.xml`; URDF parsers (Isaac, Gazebo, RViz, SAPIEN, PyBullet) → use the `.urdf`.
+* Contacts are disabled in all `.xml` files (kinematic preview); enable them for manipulation.
+* How the values were obtained, their accuracy and their limits: [`SYSID.md`](robots/hands/kistar_hand/SYSID.md).
+
+**KISTAR-SON** (5-finger hand, `robots/hands/kistar_son/`) is a separate hand and unchanged by the 2026-12-21 update.
+
+---
+
 ## Repository Layout
 
 ```
@@ -51,18 +77,17 @@ KISTAR_URDF/
 ├── LICENSE                        # BSD-3-Clause (Korea Institute of Science and Technology)
 ├── CITATION.cff
 ├── README.md                      # this file
-├── doc/                           # placeholder figures + render guide
-│   ├── kistar_hand_placeholder.svg
-│   ├── kistar_son_left_placeholder.svg
-│   ├── kistar_son_right_placeholder.svg
-│   └── RENDER.md
+├── doc/                           # preview GIF/PNG, inertia tables, render guide (RENDER.md)
+├── tools/                         # converters, inertia repair, servo identification scripts
 └── robots/
     └── hands/
-        ├── kistar_hand/           # KISTAR Hand Ver2 (4 fingers, left + right)
-        │   ├── kistar_hand_right.urdf
-        │   ├── kistar_hand_left.urdf
-        │   ├── kistar_hand_right.xml
-        │   ├── kistar_hand_left.xml   # MuJoCo MJCF (16 joints / 16 actuators)
+        ├── kistar_hand/           # KISTAR Hand Ver2 (4 fingers)
+        │   ├── kistar_hand_right[_with_franka_bracket].urdf / .xml          # 1. silicone / tactile tips
+        │   ├── kistar_hand_right_paxini[_with_franka_bracket].urdf / .xml   # 2. Paxini tips
+        │   ├── kistar_hand_left[_with_franka_bracket].urdf / .xml           # 3. left hand
+        │   ├── SYSID.md           # real-hand dynamics identification
+        │   ├── INERTIA.md         # link inertia table
+        │   ├── sysid/             # identified servo values and joint ranges (JSON)
         │   ├── README.md
         │   └── 01_kistar_hand_stl/*.STL
         └── kistar_son/            # KISTAR-SON (5 fingers, left + right)
@@ -81,6 +106,8 @@ KISTAR_URDF/
 ### 1. Install dependencies
 
 ```bash
+git clone https://github.com/JayLee00/KISTAR_URDF.git
+cd KISTAR_URDF
 conda create -n kistar-urdf python=3.11 -y
 conda activate kistar-urdf
 pip install mujoco yourdfpy numpy
@@ -91,6 +118,9 @@ pip install mujoco yourdfpy numpy
 ```bash
 # KISTAR Hand (Ver2, right)
 python -m mujoco.viewer --mjcf=robots/hands/kistar_hand/kistar_hand_right.xml
+
+# KISTAR Hand (Ver2, right, Paxini fingertips)
+python -m mujoco.viewer --mjcf=robots/hands/kistar_hand/kistar_hand_right_paxini.xml
 
 # KISTAR Hand (Ver2, left)
 python -m mujoco.viewer --mjcf=robots/hands/kistar_hand/kistar_hand_left.xml
